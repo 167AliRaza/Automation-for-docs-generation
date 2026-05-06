@@ -1,0 +1,3701 @@
+[
+  {
+    "name": "p_0001",
+    "kind": "paragraph",
+    "default": "1.05\tAward criteria for the contract (Section 153 of the Act)",
+    "location": "Paragraph 3",
+    "paragraph": 2
+  },
+  {
+    "name": "p_0002",
+    "kind": "paragraph",
+    "default": "Preliminary",
+    "location": "Paragraph 4",
+    "paragraph": 3
+  },
+  {
+    "name": "p_0003",
+    "kind": "paragraph",
+    "default": "Important: only the tenders from tenderers that meet the selection criteria, as set out in the contract documents, will be assessed for compliance in accordance with the provisions of Article 74 of the Royal Decree. Only tenders found to be compliant will be evaluated on the basis of the award criteria set out in this section.",
+    "location": "Paragraph 5",
+    "paragraph": 4
+  },
+  {
+    "name": "p_0004",
+    "kind": "paragraph",
+    "default": "Award criteria",
+    "location": "Paragraph 7",
+    "paragraph": 6
+  },
+  {
+    "name": "p_0005",
+    "kind": "paragraph",
+    "default": "For each compliant tender, the contracting authority will determine which tender is the most economically advantageous, taking into account the following award criteria and their respective weightings:",
+    "location": "Paragraph 8",
+    "paragraph": 7
+  },
+  {
+    "name": "p_0006",
+    "kind": "paragraph",
+    "default": "Lot 1: Polo shirts and T-shirts",
+    "location": "Paragraph 9",
+    "paragraph": 8
+  },
+  {
+    "name": "p_0007",
+    "kind": "paragraph",
+    "default": "Award criterion 1: price\t70 points",
+    "location": "Paragraph 10",
+    "paragraph": 9
+  },
+  {
+    "name": "p_0008",
+    "kind": "paragraph",
+    "default": "Award criterion 2: quality\t30 points",
+    "location": "Paragraph 11",
+    "paragraph": 10
+  },
+  {
+    "name": "p_0009",
+    "kind": "paragraph",
+    "default": "All points awarded to the tenderer for each award criterion are added together. The contract will be awarded to the tenderer who achieves the highest total number of points.",
+    "location": "Paragraph 12",
+    "paragraph": 11
+  },
+  {
+    "name": "p_0010",
+    "kind": "paragraph",
+    "default": "Evaluation method for the ‘price’ award criterion:",
+    "location": "Paragraph 15",
+    "paragraph": 14
+  },
+  {
+    "name": "p_0011",
+    "kind": "paragraph",
+    "default": "The award criterion will be evaluated on the basis of the rule of proportionality:",
+    "location": "Paragraph 16",
+    "paragraph": 15
+  },
+  {
+    "name": "p_0012",
+    "kind": "paragraph",
+    "default": "𝑠𝑐𝑜𝑟𝑒 =\tmin 𝑤𝑎𝑎𝑟𝑑𝑒",
+    "location": "Paragraph 19",
+    "paragraph": 18
+  },
+  {
+    "name": "p_0013",
+    "kind": "paragraph",
+    "default": "𝑤𝑎𝑎𝑟𝑑𝑒",
+    "location": "Paragraph 20",
+    "paragraph": 19
+  },
+  {
+    "name": "p_0014",
+    "kind": "paragraph",
+    "default": "max 𝑠𝑐𝑜𝑟𝑒",
+    "location": "Paragraph 21",
+    "paragraph": 20
+  },
+  {
+    "name": "p_0015",
+    "kind": "paragraph",
+    "default": "Key:",
+    "location": "Paragraph 23",
+    "paragraph": 22
+  },
+  {
+    "name": "p_0016",
+    "kind": "paragraph",
+    "default": "Min value = the lowest value of all tenders for this criterion. Value = the value of the tender being assessed.",
+    "location": "Paragraph 24",
+    "paragraph": 23
+  },
+  {
+    "name": "p_0017",
+    "kind": "paragraph",
+    "default": "The tender with the lowest price receives the maximum number of points for this criterion.",
+    "location": "Paragraph 26",
+    "paragraph": 25
+  },
+  {
+    "name": "p_0018",
+    "kind": "paragraph",
+    "default": "Evaluation method for the ‘quality’ award criterion:",
+    "location": "Paragraph 28",
+    "paragraph": 27
+  },
+  {
+    "name": "p_0019",
+    "kind": "paragraph",
+    "default": "The quality award criterion is assessed on the basis of a points system for the following sub-award criteria:",
+    "location": "Paragraph 29",
+    "paragraph": 28
+  },
+  {
+    "name": "p_0020",
+    "kind": "paragraph",
+    "default": "60% based on an examination of the technical specifications of the fabrics via laboratory tests.",
+    "location": "Paragraph 30",
+    "paragraph": 29
+  },
+  {
+    "name": "p_0021",
+    "kind": "paragraph",
+    "default": "40% based on an examination of the technical specifications of the finished product.",
+    "location": "Paragraph 31",
+    "paragraph": 30
+  },
+  {
+    "name": "p_0022",
+    "kind": "paragraph",
+    "default": "For the assessment of the technical specifications of the fabrics:",
+    "location": "Paragraph 32",
+    "paragraph": 31
+  },
+  {
+    "name": "p_0023",
+    "kind": "paragraph",
+    "default": "Firstly, the technical data sheets submitted for the base knits are compared with the required technical specifications set out in Section 3 of these specifications. If the technical data sheet does not meet the minimum requirements, the tender is considered substantially non-compliant.",
+    "location": "Paragraph 33",
+    "paragraph": 32
+  },
+  {
+    "name": "p_0024",
+    "kind": "paragraph",
+    "default": "If the technical data sheets meet the minimum requirements, the submitted fabrics will be subjected to laboratory tests to verify compliance with the minimum requirements and the standards set out in Part 3 of these specifications.",
+    "location": "Paragraph 35",
+    "paragraph": 34
+  },
+  {
+    "name": "p_0025",
+    "kind": "paragraph",
+    "default": "If the tender does not meet the minimum requirements in terms of fabric properties as established on the basis of laboratory tests, the tender shall be declared substantially non-compliant.",
+    "location": "Paragraph 36",
+    "paragraph": 35
+  },
+  {
+    "name": "p_0026",
+    "kind": "paragraph",
+    "default": "Points are awarded for each characteristic based on the test results. Each characteristic is awarded 10 points, which may be split into 2 x 5 points, if it meets the standard set out in Part 3. If the quality of the characteristic is better/higher than the desired standard, extra points are awarded for certain characteristics, as specified in the table below.",
+    "location": "Paragraph 37",
+    "paragraph": 36
+  },
+  {
+    "name": "p_0027",
+    "kind": "paragraph",
+    "default": "If the quotation, based on laboratory tests of fabric properties, does not meet the required standards, this will result in the following negative score:",
+    "location": "Paragraph 43",
+    "paragraph": 42
+  },
+  {
+    "name": "p_0028",
+    "kind": "paragraph",
+    "default": "A negative score of up to -30 points per type of fabric is accepted. If the score is below -30 points per type of fabric, the tender is declared substantially irregular. These provisions can also be found in Part 3 of the tender specifications.",
+    "location": "Paragraph 49",
+    "paragraph": 48
+  },
+  {
+    "name": "p_0029",
+    "kind": "paragraph",
+    "default": "The scores obtained via the above points system are added together. The resulting percentage is then determined.",
+    "location": "Paragraph 51",
+    "paragraph": 50
+  },
+  {
+    "name": "p_0030",
+    "kind": "paragraph",
+    "default": "This score is converted to 60% in order to obtain the points achieved for the sub-award criterion ‘60% on the examination of technical specifications of the substances via laboratory tests’.",
+    "location": "Paragraph 52",
+    "paragraph": 51
+  },
+  {
+    "name": "p_0031",
+    "kind": "paragraph",
+    "default": "This is then the final score for the sub-award criterion ‘examination of the technical specifications of the materials’.",
+    "location": "Paragraph 53",
+    "paragraph": 52
+  },
+  {
+    "name": "p_0032",
+    "kind": "paragraph",
+    "default": "For the assessment of the technical specifications of the finished article:",
+    "location": "Paragraph 55",
+    "paragraph": 54
+  },
+  {
+    "name": "p_0033",
+    "kind": "paragraph",
+    "default": "Firstly, the samples submitted will be compared with the required manufacturing specifications set out in Section 3 of these specifications. If the samples do not comply with these specifications, with the exception of the dimensions, the tender will be considered substantially non-compliant.",
+    "location": "Paragraph 56",
+    "paragraph": 55
+  },
+  {
+    "name": "p_0034",
+    "kind": "paragraph",
+    "default": "If the submitted samples comply with the requested manufacturing specifications, with the exception of the dimensions, the samples will be checked for manufacturing quality and dimensions as specified in Part 3 of these specifications.",
+    "location": "Paragraph 58",
+    "paragraph": 57
+  },
+  {
+    "name": "p_0035",
+    "kind": "paragraph",
+    "default": "The tender samples submitted will also be subjected to laboratory tests as specified in Part 3 of these specifications.",
+    "location": "Paragraph 59",
+    "paragraph": 58
+  },
+  {
+    "name": "p_0036",
+    "kind": "paragraph",
+    "default": "Points will be awarded for each characteristic based on the laboratory results. Each characteristic will receive a maximum of 10 points, which may be split into 2 x 5 points, if it complies with the standard specified in Part 3.",
+    "location": "Paragraph 60",
+    "paragraph": 59
+  },
+  {
+    "name": "p_0037",
+    "kind": "paragraph",
+    "default": "* The rule of proportionality is defined as follows:",
+    "location": "Paragraph 69",
+    "paragraph": 68
+  },
+  {
+    "name": "p_0038",
+    "kind": "paragraph",
+    "default": "𝑤𝑎𝑎𝑟𝑑𝑒",
+    "location": "Paragraph 70",
+    "paragraph": 69
+  },
+  {
+    "name": "p_0039",
+    "kind": "paragraph",
+    "default": "𝑠𝑐𝑜𝑟𝑒 =\t∙ 5",
+    "location": "Paragraph 71",
+    "paragraph": 70
+  },
+  {
+    "name": "p_0040",
+    "kind": "paragraph",
+    "default": "𝑚𝑎𝑥 𝑤𝑎𝑎𝑟𝑑𝑒",
+    "location": "Paragraph 72",
+    "paragraph": 71
+  },
+  {
+    "name": "p_0041",
+    "kind": "paragraph",
+    "default": "Key:",
+    "location": "Paragraph 73",
+    "paragraph": 72
+  },
+  {
+    "name": "p_0042",
+    "kind": "paragraph",
+    "default": "Max value = the highest value (test result) of all tenders. Value = the value of the tender being assessed.",
+    "location": "Paragraph 74",
+    "paragraph": 73
+  },
+  {
+    "name": "p_0043",
+    "kind": "paragraph",
+    "default": "The tender with the highest value receives the maximum number of points. The final value is determined to two decimal places.",
+    "location": "Paragraph 75",
+    "paragraph": 74
+  },
+  {
+    "name": "p_0044",
+    "kind": "paragraph",
+    "default": "If, after 5 washes, manufacturing defects are found in the submitted samples, with the exception of minor manufacturing defects, the tender will be declared substantially non-compliant.",
+    "location": "Paragraph 77",
+    "paragraph": 76
+  },
+  {
+    "name": "p_0045",
+    "kind": "paragraph",
+    "default": "If the tender does not meet the required standards regarding the dimensions specified in the manufacturing specifications as set out in Part 3, this will result in the following negative score:",
+    "location": "Paragraph 78",
+    "paragraph": 77
+  },
+  {
+    "name": "p_0046",
+    "kind": "paragraph",
+    "default": "A maximum of 7 deviations will be accepted for all garments combined. If there are more than 7 deviations, the tender will be declared substantially non-compliant. These provisions can also be found in Part 3 of the specifications.",
+    "location": "Paragraph 81",
+    "paragraph": 80
+  },
+  {
+    "name": "p_0047",
+    "kind": "paragraph",
+    "default": "In the event of a successful bid, the items to be supplied must comply with all dimensions of the manufacturing specifications. This will be checked using 4 production samples (at the contractor’s expense). If this requirement is not met, the polo shirts and/or T-shirts will be rejected and remanufactured at the contractor’s expense.",
+    "location": "Paragraph 82",
+    "paragraph": 81
+  },
+  {
+    "name": "p_0048",
+    "kind": "paragraph",
+    "default": "The scores obtained via the above-mentioned scoring system are added together. The resulting percentage is then determined.",
+    "location": "Paragraph 84",
+    "paragraph": 83
+  },
+  {
+    "name": "p_0049",
+    "kind": "paragraph",
+    "default": "This score is converted to 40% in order to determine the points awarded for the sub-award criterion ‘40% for the examination of the technical specifications of the finished product’.",
+    "location": "Paragraph 85",
+    "paragraph": 84
+  },
+  {
+    "name": "p_0050",
+    "kind": "paragraph",
+    "default": "This is then the final score for the sub-award criterion ‘examination of the technical specifications of the finished product’. The scores for both sub-award criteria are added together to arrive at the total score for the quality award criterion.",
+    "location": "Paragraph 86",
+    "paragraph": 85
+  },
+  {
+    "name": "p_0051",
+    "kind": "paragraph",
+    "default": "All points scored by the tenderer for each award criterion are added together. The contract will be awarded to the tenderer who scores the highest number of points.",
+    "location": "Paragraph 87",
+    "paragraph": 86
+  },
+  {
+    "name": "p_0052",
+    "kind": "paragraph",
+    "default": "3.03\tLot 1: Polo shirts and T-shirts",
+    "location": "Paragraph 91",
+    "paragraph": 90
+  },
+  {
+    "name": "p_0053",
+    "kind": "paragraph",
+    "default": "Item 1: White driver’s polo shirt",
+    "location": "Paragraph 92",
+    "paragraph": 91
+  },
+  {
+    "name": "p_0054",
+    "kind": "paragraph",
+    "default": "Technical specifications of the basic knit",
+    "location": "Paragraph 93",
+    "paragraph": 92
+  },
+  {
+    "name": "p_0055",
+    "kind": "paragraph",
+    "default": "The supplier must include the technical data sheet for the fabric used with their quotation, supplemented by laboratory reports confirming the requested technical specifications where available. Please provide as many of the properties listed above as possible on the technical data sheet.",
+    "location": "Paragraph 96",
+    "paragraph": 95
+  },
+  {
+    "name": "p_0056",
+    "kind": "paragraph",
+    "default": "Initially, the submitted technical data sheet for the base knit will be compared with the requested technical specifications for the base knit. If the technical data sheet does not meet the minimum requirements, the quotation will be considered substantially non-compliant.",
+    "location": "Paragraph 98",
+    "paragraph": 97
+  },
+  {
+    "name": "p_0057",
+    "kind": "paragraph",
+    "default": "If the technical data sheet meets the minimum requirements, the submitted fabrics will be subjected to laboratory tests to verify compliance with the minimum requirements and standards.",
+    "location": "Paragraph 99",
+    "paragraph": 98
+  },
+  {
+    "name": "p_0058",
+    "kind": "paragraph",
+    "default": "The laboratory results are binding and take precedence over the values stated on the submitted technical data sheet. If, based on laboratory tests, the tender does not meet the minimum requirements in terms of fabric properties, the tender will be declared substantially non-compliant.",
+    "location": "Paragraph 100",
+    "paragraph": 99
+  },
+  {
+    "name": "p_0059",
+    "kind": "paragraph",
+    "default": "Points are awarded on the basis of the laboratory results, as set out in section 1.05 of these tender documents. If the quality is better/higher than the required standard, extra points are awarded for certain properties, as also set out in section 1.05.",
+    "location": "Paragraph 102",
+    "paragraph": 101
+  },
+  {
+    "name": "p_0060",
+    "kind": "paragraph",
+    "default": "If the tender does not meet the required standards in terms of fabric properties as determined by laboratory tests, this will result in a negative score as specified in 1.05.",
+    "location": "Paragraph 103",
+    "paragraph": 102
+  },
+  {
+    "name": "p_0061",
+    "kind": "paragraph",
+    "default": "A negative score of up to -30 points is acceptable.",
+    "location": "Paragraph 104",
+    "paragraph": 103
+  },
+  {
+    "name": "p_0062",
+    "kind": "paragraph",
+    "default": "If the score is below -30 points, the tender will be declared substantially irregular.",
+    "location": "Paragraph 105",
+    "paragraph": 104
+  },
+  {
+    "name": "p_0063",
+    "kind": "paragraph",
+    "default": "Manufacturing specifications for white polo shirt for drivers",
+    "location": "Paragraph 107",
+    "paragraph": 106
+  },
+  {
+    "name": "p_0064",
+    "kind": "paragraph",
+    "default": "The garment must be manufactured in accordance with the description below.",
+    "location": "Paragraph 108",
+    "paragraph": 107
+  },
+  {
+    "name": "p_0065",
+    "kind": "paragraph",
+    "default": "The finish must be of impeccable quality.",
+    "location": "Paragraph 138",
+    "paragraph": 137
+  },
+  {
+    "name": "p_0066",
+    "kind": "paragraph",
+    "default": "comfort/classic fit (not slim fit);",
+    "location": "Paragraph 139",
+    "paragraph": 138
+  },
+  {
+    "name": "p_0067",
+    "kind": "paragraph",
+    "default": "collar fastening:",
+    "location": "Paragraph 140",
+    "paragraph": 139
+  },
+  {
+    "name": "p_0068",
+    "kind": "paragraph",
+    "default": "the part to which the buttons are attached is yellow (both top and bottom);",
+    "location": "Paragraph 141",
+    "paragraph": 140
+  },
+  {
+    "name": "p_0069",
+    "kind": "paragraph",
+    "default": "the section featuring the buttonholes is yellow at the bottom, in accordance with Pantone 109 C or a (visual) approximation. The top is white;",
+    "location": "Paragraph 142",
+    "paragraph": 141
+  },
+  {
+    "name": "p_0070",
+    "kind": "paragraph",
+    "default": "the collar is made from ribbed knit;",
+    "location": "Paragraph 143",
+    "paragraph": 142
+  },
+  {
+    "name": "p_0071",
+    "kind": "paragraph",
+    "default": "the inside of the collar is finished with a yellow neck tape (identical to the yellow colour of the collar fastening);",
+    "location": "Paragraph 144",
+    "paragraph": 143
+  },
+  {
+    "name": "p_0072",
+    "kind": "paragraph",
+    "default": "the sleeves feature a tricot sleeve strip;",
+    "location": "Paragraph 145",
+    "paragraph": 144
+  },
+  {
+    "name": "p_0073",
+    "kind": "paragraph",
+    "default": "the polo shirt is finished with a hem at the bottom;",
+    "location": "Paragraph 146",
+    "paragraph": 145
+  },
+  {
+    "name": "p_0074",
+    "kind": "paragraph",
+    "default": "there is a small vent on both sides;",
+    "location": "Paragraph 147",
+    "paragraph": 146
+  },
+  {
+    "name": "p_0075",
+    "kind": "paragraph",
+    "default": "no chest pockets;",
+    "location": "Paragraph 148",
+    "paragraph": 147
+  },
+  {
+    "name": "p_0076",
+    "kind": "paragraph",
+    "default": "no shoulder tabs;",
+    "location": "Paragraph 149",
+    "paragraph": 148
+  },
+  {
+    "name": "p_0077",
+    "kind": "paragraph",
+    "default": "An embroidered De Lijn logo is featured on the left chest. This is the full De Lijn logo (not a cropped version as specified in Appendix 3) with a height of 4 cm.",
+    "location": "Paragraph 150",
+    "paragraph": 149
+  },
+  {
+    "name": "p_0078",
+    "kind": "paragraph",
+    "default": "The supplier must include the technical drawing with the quotation.",
+    "location": "Paragraph 152",
+    "paragraph": 151
+  },
+  {
+    "name": "p_0079",
+    "kind": "paragraph",
+    "default": "Initially, the samples submitted are compared with the requested manufacturing specifications. If the samples do not comply with these, with the exception of the dimensions, the quotation is considered to be substantially non-compliant.",
+    "location": "Paragraph 154",
+    "paragraph": 153
+  },
+  {
+    "name": "p_0080",
+    "kind": "paragraph",
+    "default": "If the submitted samples meet the requested manufacturing specifications, with the exception of the dimensions, the samples will be checked for:",
+    "location": "Paragraph 156",
+    "paragraph": 155
+  },
+  {
+    "name": "p_0081",
+    "kind": "paragraph",
+    "default": "the quality of the manufacture, namely the finish, seams, embroidered logo, etc. These must be carried out to the highest standard;",
+    "location": "Paragraph 157",
+    "paragraph": 156
+  },
+  {
+    "name": "p_0082",
+    "kind": "paragraph",
+    "default": "the dimensions.",
+    "location": "Paragraph 158",
+    "paragraph": 157
+  },
+  {
+    "name": "p_0083",
+    "kind": "paragraph",
+    "default": "The submitted quotation samples are also subjected to laboratory tests. These laboratory tests check:",
+    "location": "Paragraph 159",
+    "paragraph": 158
+  },
+  {
+    "name": "p_0084",
+    "kind": "paragraph",
+    "default": "seam slippage (ISO 13936-1) (force at 3 mm and 5 mm) on an existing seam (10 test pieces distributed across the various seams);",
+    "location": "Paragraph 160",
+    "paragraph": 159
+  },
+  {
+    "name": "p_0085",
+    "kind": "paragraph",
+    "default": "after 5 washes, no manufacturing defects may occur (such as excessive puckering or excessive shrinkage of seams and stitching, loosening or blistering of any interlinings, loosening or fraying of stitching, etc.). The results described by the laboratory will be assessed reasonably. Minor manufacturing defects may be accepted.",
+    "location": "Paragraph 161",
+    "paragraph": 160
+  },
+  {
+    "name": "p_0086",
+    "kind": "paragraph",
+    "default": "Points will be awarded on the basis of these results, as specified in section 1.05 of these tender documents.",
+    "location": "Paragraph 162",
+    "paragraph": 161
+  },
+  {
+    "name": "p_0087",
+    "kind": "paragraph",
+    "default": "If, after 5 washes, manufacturing defects occur on the submitted samples, with the exception of minor manufacturing defects, the tender will be declared substantially non-compliant.",
+    "location": "Paragraph 163",
+    "paragraph": 162
+  },
+  {
+    "name": "p_0088",
+    "kind": "paragraph",
+    "default": "If the tender does not meet the required standards regarding the dimensions specified in the manufacturing specifications, this will result in a negative score as set out in 1.05.",
+    "location": "Paragraph 164",
+    "paragraph": 163
+  },
+  {
+    "name": "p_0089",
+    "kind": "paragraph",
+    "default": "A maximum of 7 discrepancies will be accepted across the various items.",
+    "location": "Paragraph 165",
+    "paragraph": 164
+  },
+  {
+    "name": "p_0090",
+    "kind": "paragraph",
+    "default": "If there are more than 7 discrepancies across the various items, the quotation will be deemed substantially irregular.",
+    "location": "Paragraph 166",
+    "paragraph": 165
+  },
+  {
+    "name": "p_0091",
+    "kind": "paragraph",
+    "default": "Care",
+    "location": "Paragraph 168",
+    "paragraph": 167
+  },
+  {
+    "name": "p_0092",
+    "kind": "paragraph",
+    "default": "The white polo shirt must be machine-washed (not hand-washed). Washable at a minimum of 40°C.",
+    "location": "Paragraph 169",
+    "paragraph": 168
+  },
+  {
+    "name": "p_0093",
+    "kind": "paragraph",
+    "default": "The care instructions must be included in the quotation.",
+    "location": "Paragraph 170",
+    "paragraph": 169
+  },
+  {
+    "name": "p_0094",
+    "kind": "paragraph",
+    "default": "Size chart for white driver’s polo shirt",
+    "location": "Paragraph 174",
+    "paragraph": 173
+  },
+  {
+    "name": "p_0095",
+    "kind": "paragraph",
+    "default": "The supplier must include the size charts with the quotation. Sizes in centimetres.",
+    "location": "Paragraph 175",
+    "paragraph": 174
+  },
+  {
+    "name": "p_0096",
+    "kind": "paragraph",
+    "default": "Flemish Transport Company - De Lijn",
+    "location": "Paragraph 176",
+    "paragraph": 175
+  },
+  {
+    "name": "p_0097",
+    "kind": "paragraph",
+    "default": "order number\tpage number",
+    "location": "Paragraph 178",
+    "paragraph": 177
+  },
+  {
+    "name": "p_0098",
+    "kind": "paragraph",
+    "default": "202500231\t11",
+    "location": "Paragraph 179",
+    "paragraph": 178
+  },
+  {
+    "name": "p_0099",
+    "kind": "paragraph",
+    "default": "Items 2 and 3: Grey polo shirt for security and intervention officers",
+    "location": "Paragraph 185",
+    "paragraph": 184
+  },
+  {
+    "name": "p_0100",
+    "kind": "paragraph",
+    "default": "Technical specifications of the basic knit",
+    "location": "Paragraph 186",
+    "paragraph": 185
+  },
+  {
+    "name": "p_0101",
+    "kind": "paragraph",
+    "default": "The supplier must include the technical data sheet for the fabric used with their quotation, supplemented by laboratory reports confirming compliance with the requested technical specifications, where available. Please ensure that the technical data sheet includes as many of the properties listed above as possible.",
+    "location": "Paragraph 189",
+    "paragraph": 188
+  },
+  {
+    "name": "p_0102",
+    "kind": "paragraph",
+    "default": "Initially, the submitted technical data sheet for the base knit will be compared with the requested technical specifications for the base knit. If the technical data sheet does not meet the minimum requirements, the quotation will be considered substantially non-compliant.",
+    "location": "Paragraph 191",
+    "paragraph": 190
+  },
+  {
+    "name": "p_0103",
+    "kind": "paragraph",
+    "default": "If the technical data sheet meets the minimum requirements, the submitted fabrics will be subjected to laboratory tests to verify compliance with the minimum requirements and standards.",
+    "location": "Paragraph 192",
+    "paragraph": 191
+  },
+  {
+    "name": "p_0104",
+    "kind": "paragraph",
+    "default": "The laboratory results are binding and take precedence over the values stated on the submitted technical data sheet. If the tender does not meet the minimum requirements in terms of fabric properties as determined by laboratory tests, the tender will be declared substantially non-compliant.",
+    "location": "Paragraph 193",
+    "paragraph": 192
+  },
+  {
+    "name": "p_0105",
+    "kind": "paragraph",
+    "default": "Points will be awarded on the basis of the laboratory results, as specified in clause 1.05 of these tender documents. If the quality exceeds the required standard, extra points will be awarded for certain properties, as also specified in clause 1.05.",
+    "location": "Paragraph 195",
+    "paragraph": 194
+  },
+  {
+    "name": "p_0106",
+    "kind": "paragraph",
+    "default": "If the tender, in terms of fabric properties established on the basis of laboratory tests, does not meet the required standards, this will result in a negative score as specified in 1.05.",
+    "location": "Paragraph 196",
+    "paragraph": 195
+  },
+  {
+    "name": "p_0107",
+    "kind": "paragraph",
+    "default": "A negative score of up to -30 points is acceptable.",
+    "location": "Paragraph 198",
+    "paragraph": 197
+  },
+  {
+    "name": "p_0108",
+    "kind": "paragraph",
+    "default": "If the score is below -30 points, the quotation is declared substantially non-compliant.",
+    "location": "Paragraph 199",
+    "paragraph": 198
+  },
+  {
+    "name": "p_0109",
+    "kind": "paragraph",
+    "default": "Manufacturing specifications for grey security inspector polo shirt",
+    "location": "Paragraph 201",
+    "paragraph": 200
+  },
+  {
+    "name": "p_0110",
+    "kind": "paragraph",
+    "default": "Grey security inspector polo shirt\tGrey security inspector polo shirt",
+    "location": "Paragraph 203",
+    "paragraph": 202
+  },
+  {
+    "name": "p_0111",
+    "kind": "paragraph",
+    "default": "The garment must be made in accordance with the description below. The finish must be of impeccable quality.",
+    "location": "Paragraph 206",
+    "paragraph": 205
+  },
+  {
+    "name": "p_0112",
+    "kind": "paragraph",
+    "default": "comfort/classic fit (not slim fit);",
+    "location": "Paragraph 207",
+    "paragraph": 206
+  },
+  {
+    "name": "p_0113",
+    "kind": "paragraph",
+    "default": "2-button collar fastening;",
+    "location": "Paragraph 208",
+    "paragraph": 207
+  },
+  {
+    "name": "p_0114",
+    "kind": "paragraph",
+    "default": "the collar and cuffs are made from ribbed knit;",
+    "location": "Paragraph 209",
+    "paragraph": 208
+  },
+  {
+    "name": "p_0115",
+    "kind": "paragraph",
+    "default": "finished with a hem at the bottom;",
+    "location": "Paragraph 210",
+    "paragraph": 209
+  },
+  {
+    "name": "p_0116",
+    "kind": "paragraph",
+    "default": "a small vent of approximately 4.5 cm ± 0.5 cm is provided on both sides;",
+    "location": "Paragraph 211",
+    "paragraph": 210
+  },
+  {
+    "name": "p_0117",
+    "kind": "paragraph",
+    "default": "no chest pockets;",
+    "location": "Paragraph 212",
+    "paragraph": 211
+  },
+  {
+    "name": "p_0118",
+    "kind": "paragraph",
+    "default": "no shoulder tabs;",
+    "location": "Paragraph 214",
+    "paragraph": 213
+  },
+  {
+    "name": "p_0119",
+    "kind": "paragraph",
+    "default": "a yellow stripe is featured on the polo shirt:",
+    "location": "Paragraph 215",
+    "paragraph": 214
+  },
+  {
+    "name": "p_0120",
+    "kind": "paragraph",
+    "default": "applied via cut and seam;",
+    "location": "Paragraph 216",
+    "paragraph": 215
+  },
+  {
+    "name": "p_0121",
+    "kind": "paragraph",
+    "default": "this does not extend onto the collar fastening;",
+    "location": "Paragraph 217",
+    "paragraph": 216
+  },
+  {
+    "name": "p_0122",
+    "kind": "paragraph",
+    "default": "colour: Pantone 13-0858 TCX or similar;",
+    "location": "Paragraph 218",
+    "paragraph": 217
+  },
+  {
+    "name": "p_0123",
+    "kind": "paragraph",
+    "default": "the yellow knit is of the same quality as the grey version;",
+    "location": "Paragraph 219",
+    "paragraph": 218
+  },
+  {
+    "name": "p_0124",
+    "kind": "paragraph",
+    "default": "position: see size chart;",
+    "location": "Paragraph 220",
+    "paragraph": 219
+  },
+  {
+    "name": "p_0125",
+    "kind": "paragraph",
+    "default": "width:",
+    "location": "Paragraph 221",
+    "paragraph": 220
+  },
+  {
+    "name": "p_0126",
+    "kind": "paragraph",
+    "default": "2 cm ± 0.2 cm on the front and back;",
+    "location": "Paragraph 222",
+    "paragraph": 221
+  },
+  {
+    "name": "p_0127",
+    "kind": "paragraph",
+    "default": "1.5 cm ± 0.2 cm on the sleeves.",
+    "location": "Paragraph 223",
+    "paragraph": 222
+  },
+  {
+    "name": "p_0128",
+    "kind": "paragraph",
+    "default": "The yellow stripe on the sleeve and front/back panels is at a slight angle. The different",
+    "location": "Paragraph 224",
+    "paragraph": 223
+  },
+  {
+    "name": "p_0129",
+    "kind": "paragraph",
+    "default": "widths of the yellow line are necessary to ensure the stripe continues smoothly across the seam, as shown in the image below;",
+    "location": "Paragraph 225",
+    "paragraph": 224
+  },
+  {
+    "name": "p_0130",
+    "kind": "paragraph",
+    "default": "logos:",
+    "location": "Paragraph 228",
+    "paragraph": 227
+  },
+  {
+    "name": "p_0131",
+    "kind": "paragraph",
+    "default": "the left breast features the “De Lijn” logo, 2 cm ± 0.2 cm below the yellow stripe;",
+    "location": "Paragraph 229",
+    "paragraph": 228
+  },
+  {
+    "name": "p_0132",
+    "kind": "paragraph",
+    "default": "the right chest features the “Vigilis” logo, 2 cm ± 0.2 cm below the yellow stripe.",
+    "location": "Paragraph 232",
+    "paragraph": 231
+  },
+  {
+    "name": "p_0133",
+    "kind": "paragraph",
+    "default": "This “Vigilis” logo is only featured on the polo shirt where “SECURITY” is embroidered on the back;",
+    "location": "Paragraph 235",
+    "paragraph": 234
+  },
+  {
+    "name": "p_0134",
+    "kind": "paragraph",
+    "default": "the distance between the two logos is 16 cm for size L. This distance varies depending on the size.",
+    "location": "Paragraph 236",
+    "paragraph": 235
+  },
+  {
+    "name": "p_0135",
+    "kind": "paragraph",
+    "default": "Approximate measurements: 2XS: 12 cm, XS: 13 cm, S: 14 cm, M: 15 cm, L: 16 cm, XL: 17 cm, XXL: 18 cm, 3XL: 19 cm, 4XL: 20 cm, 5XL: 21 cm, 6XL: 22 cm;",
+    "location": "Paragraph 238",
+    "paragraph": 237
+  },
+  {
+    "name": "p_0136",
+    "kind": "paragraph",
+    "default": "both the ‘De Lijn’ logo and the Vigilis logo are supplied by De Lijn.",
+    "location": "Paragraph 239",
+    "paragraph": 238
+  },
+  {
+    "name": "p_0137",
+    "kind": "paragraph",
+    "default": "For samples at the quotation stage, these logos must be requested from Wendy Samyn (wendy.samyn@delijn.be ).",
+    "location": "Paragraph 240",
+    "paragraph": 239
+  },
+  {
+    "name": "p_0138",
+    "kind": "paragraph",
+    "default": "For orders placed after the framework agreement has been awarded, the required number of Vigilis logos and De Lijn logos (proportional to the number of items ordered) will be supplied free of charge to the supplier by De Lijn, following a request by the supplier to Sarie Elst (sarie.elst@delijn.be );",
+    "location": "Paragraph 241",
+    "paragraph": 240
+  },
+  {
+    "name": "p_0139",
+    "kind": "paragraph",
+    "default": "‘SECURITY’ or ‘INTERVENTIE’ is embroidered on the back.",
+    "location": "Paragraph 242",
+    "paragraph": 241
+  },
+  {
+    "name": "p_0140",
+    "kind": "paragraph",
+    "default": "Colour: white;",
+    "location": "Paragraph 243",
+    "paragraph": 242
+  },
+  {
+    "name": "p_0141",
+    "kind": "paragraph",
+    "default": "Font:",
+    "location": "Paragraph 244",
+    "paragraph": 243
+  },
+  {
+    "name": "p_0142",
+    "kind": "paragraph",
+    "default": "SECURITY is in the specified font ‘Flanders Art Sans Bold’.",
+    "location": "Paragraph 245",
+    "paragraph": 244
+  },
+  {
+    "name": "p_0143",
+    "kind": "paragraph",
+    "default": "The font used for ‘INTERVENTIE’ is ‘Flanders Art Sans Bold Condensed’. The font can be requested from the Flemish Government.",
+    "location": "Paragraph 246",
+    "paragraph": 245
+  },
+  {
+    "name": "p_0144",
+    "kind": "paragraph",
+    "default": "position: 4 cm above the yellow line;",
+    "location": "Paragraph 247",
+    "paragraph": 246
+  },
+  {
+    "name": "p_0145",
+    "kind": "paragraph",
+    "default": "dimensions:",
+    "location": "Paragraph 248",
+    "paragraph": 247
+  },
+  {
+    "name": "p_0146",
+    "kind": "paragraph",
+    "default": "The embroidery must not cause irritation on direct contact with the skin.",
+    "location": "Paragraph 251",
+    "paragraph": 250
+  },
+  {
+    "name": "p_0147",
+    "kind": "paragraph",
+    "default": "The finish on the inside must be such that no hard or abrasive parts can be felt. The fabric must remain supple at the point of the embroidery.",
+    "location": "Paragraph 252",
+    "paragraph": 251
+  },
+  {
+    "name": "p_0148",
+    "kind": "paragraph",
+    "default": "The supplier shall include the technical drawings with the quotation.",
+    "location": "Paragraph 254",
+    "paragraph": 253
+  },
+  {
+    "name": "p_0149",
+    "kind": "paragraph",
+    "default": "Firstly, the submitted samples are compared with the requested manufacturing specifications. If the samples do not meet these specifications, with the exception of the dimensions, the quotation will be considered substantially non-compliant.",
+    "location": "Paragraph 256",
+    "paragraph": 255
+  },
+  {
+    "name": "p_0150",
+    "kind": "paragraph",
+    "default": "If the submitted samples meet the requested manufacturing specifications, with the exception of the dimensions, the samples are checked for:",
+    "location": "Paragraph 258",
+    "paragraph": 257
+  },
+  {
+    "name": "p_0151",
+    "kind": "paragraph",
+    "default": "the quality of the manufacture, namely the finish, seams, etc. These must be carried out in accordance with best practice;",
+    "location": "Paragraph 259",
+    "paragraph": 258
+  },
+  {
+    "name": "p_0152",
+    "kind": "paragraph",
+    "default": "the dimensions.",
+    "location": "Paragraph 260",
+    "paragraph": 259
+  },
+  {
+    "name": "p_0153",
+    "kind": "paragraph",
+    "default": "The tender samples submitted will also be subjected to laboratory tests. These laboratory tests will check:",
+    "location": "Paragraph 261",
+    "paragraph": 260
+  },
+  {
+    "name": "p_0154",
+    "kind": "paragraph",
+    "default": "seam slippage (ISO 13936-1) (force at 3 mm and 5 mm) on an existing seam (10 test specimens distributed across the various seams);",
+    "location": "Paragraph 262",
+    "paragraph": 261
+  },
+  {
+    "name": "p_0155",
+    "kind": "paragraph",
+    "default": "After 5 washes, no manufacturing defects should be present (such as excessive wrinkling or significant shrinkage of seams and stitching, loosening or blistering of any interlinings, loosening or fraying of stitching, etc.). The results described by the laboratory will be assessed on a reasonable basis. Minor manufacturing defects may be accepted.",
+    "location": "Paragraph 263",
+    "paragraph": 262
+  },
+  {
+    "name": "p_0156",
+    "kind": "paragraph",
+    "default": "Points are awarded on the basis of these results, as specified in section 1.05 of these tender documents.",
+    "location": "Paragraph 264",
+    "paragraph": 263
+  },
+  {
+    "name": "p_0157",
+    "kind": "paragraph",
+    "default": "If, after 5 washes, manufacturing defects occur on the submitted samples, with the exception of minor manufacturing defects, the tender shall be declared substantially non-compliant.",
+    "location": "Paragraph 265",
+    "paragraph": 264
+  },
+  {
+    "name": "p_0158",
+    "kind": "paragraph",
+    "default": "If the tender does not meet the required standards regarding the dimensions specified in the manufacturing specifications, this will result in a negative score as set out in 1.05.",
+    "location": "Paragraph 266",
+    "paragraph": 265
+  },
+  {
+    "name": "p_0159",
+    "kind": "paragraph",
+    "default": "A maximum of 7 deviations will be accepted across the various items.",
+    "location": "Paragraph 267",
+    "paragraph": 266
+  },
+  {
+    "name": "p_0160",
+    "kind": "paragraph",
+    "default": "If there are more than 7 deviations across the various items, the tender shall be declared substantially non-compliant.",
+    "location": "Paragraph 268",
+    "paragraph": 267
+  },
+  {
+    "name": "p_0161",
+    "kind": "paragraph",
+    "default": "Care",
+    "location": "Paragraph 270",
+    "paragraph": 269
+  },
+  {
+    "name": "p_0162",
+    "kind": "paragraph",
+    "default": "The grey polo shirt must be machine-washed (not hand-washed). Washable at a minimum of 30°C.",
+    "location": "Paragraph 271",
+    "paragraph": 270
+  },
+  {
+    "name": "p_0163",
+    "kind": "paragraph",
+    "default": "The care instructions must be included in the quotation.",
+    "location": "Paragraph 272",
+    "paragraph": 271
+  },
+  {
+    "name": "p_0164",
+    "kind": "paragraph",
+    "default": "Size chart for grey polo shirt",
+    "location": "Paragraph 276",
+    "paragraph": 275
+  },
+  {
+    "name": "p_0165",
+    "kind": "paragraph",
+    "default": "The supplier will include the size charts with the quotation. Sizes in centimetres.",
+    "location": "Paragraph 277",
+    "paragraph": 276
+  },
+  {
+    "name": "p_0166",
+    "kind": "paragraph",
+    "default": "Flemish Transport Company - De Lijn",
+    "location": "Paragraph 278",
+    "paragraph": 277
+  },
+  {
+    "name": "p_0167",
+    "kind": "paragraph",
+    "default": "order number\tpage number",
+    "location": "Paragraph 280",
+    "paragraph": 279
+  },
+  {
+    "name": "p_0168",
+    "kind": "paragraph",
+    "default": "202500231\t17",
+    "location": "Paragraph 281",
+    "paragraph": 280
+  },
+  {
+    "name": "p_0169",
+    "kind": "paragraph",
+    "default": "Items 4 and 5: Grey security and intervention inspector T-shirt",
+    "location": "Paragraph 287",
+    "paragraph": 286
+  },
+  {
+    "name": "p_0170",
+    "kind": "paragraph",
+    "default": "Technical specifications of the basic knit",
+    "location": "Paragraph 288",
+    "paragraph": 287
+  },
+  {
+    "name": "p_0171",
+    "kind": "paragraph",
+    "default": "The supplier must include the technical data sheet for the fabric used with their quotation, supplemented by laboratory reports confirming the requested technical specifications where available. Please include as many of the properties listed above as possible on the technical data sheet.",
+    "location": "Paragraph 291",
+    "paragraph": 290
+  },
+  {
+    "name": "p_0172",
+    "kind": "paragraph",
+    "default": "Initially, the submitted technical data sheet for the base knit will be compared with the requested technical specifications for the base knit. If the technical data sheet does not meet the minimum requirements, the quotation will be considered substantially non-compliant.",
+    "location": "Paragraph 293",
+    "paragraph": 292
+  },
+  {
+    "name": "p_0173",
+    "kind": "paragraph",
+    "default": "If the technical data sheet meets the minimum requirements, the submitted fabrics will be subjected to laboratory tests to verify compliance with the minimum requirements and standards.",
+    "location": "Paragraph 294",
+    "paragraph": 293
+  },
+  {
+    "name": "p_0174",
+    "kind": "paragraph",
+    "default": "The laboratory results are binding and take precedence over the values stated in the technical data sheet submitted. If the tender does not meet the minimum requirements regarding fabric properties as determined by laboratory tests, the tender will be declared substantially non-compliant.",
+    "location": "Paragraph 295",
+    "paragraph": 294
+  },
+  {
+    "name": "p_0175",
+    "kind": "paragraph",
+    "default": "Points will be awarded on the basis of the laboratory results, as set out in section 1.05 of these tender documents. If the quality is better/higher than the required standard, extra points will be awarded for certain properties, as also set out in section 1.05.",
+    "location": "Paragraph 297",
+    "paragraph": 296
+  },
+  {
+    "name": "p_0176",
+    "kind": "paragraph",
+    "default": "If the tender does not meet the required standards in terms of fabric properties as determined by laboratory tests, this will result in a negative score as specified in 1.05.",
+    "location": "Paragraph 298",
+    "paragraph": 297
+  },
+  {
+    "name": "p_0177",
+    "kind": "paragraph",
+    "default": "A negative score of up to -30 points is acceptable.",
+    "location": "Paragraph 300",
+    "paragraph": 299
+  },
+  {
+    "name": "p_0178",
+    "kind": "paragraph",
+    "default": "If the score is below -30 points, the tender will be declared substantially irregular.",
+    "location": "Paragraph 301",
+    "paragraph": 300
+  },
+  {
+    "name": "p_0179",
+    "kind": "paragraph",
+    "default": "Garment specifications: Grey security guard T-shirt",
+    "location": "Paragraph 303",
+    "paragraph": 302
+  },
+  {
+    "name": "p_0180",
+    "kind": "paragraph",
+    "default": "Grey security inspector T-shirt\tGrey inspector intervention T-shirt",
+    "location": "Paragraph 305",
+    "paragraph": 304
+  },
+  {
+    "name": "p_0181",
+    "kind": "paragraph",
+    "default": "The garment must be manufactured in accordance with the description below. The finish must be of impeccable quality.",
+    "location": "Paragraph 309",
+    "paragraph": 308
+  },
+  {
+    "name": "p_0182",
+    "kind": "paragraph",
+    "default": "comfort/classic fit (not slim fit);",
+    "location": "Paragraph 310",
+    "paragraph": 309
+  },
+  {
+    "name": "p_0183",
+    "kind": "paragraph",
+    "default": "V-neck;",
+    "location": "Paragraph 311",
+    "paragraph": 310
+  },
+  {
+    "name": "p_0184",
+    "kind": "paragraph",
+    "default": "a small slit of approximately 2 cm ± 0.5 cm is provided on both sides;",
+    "location": "Paragraph 312",
+    "paragraph": 311
+  },
+  {
+    "name": "p_0185",
+    "kind": "paragraph",
+    "default": "A yellow stripe is to be incorporated into the T-shirt:",
+    "location": "Paragraph 313",
+    "paragraph": 312
+  },
+  {
+    "name": "p_0186",
+    "kind": "paragraph",
+    "default": "via cut and seam;",
+    "location": "Paragraph 314",
+    "paragraph": 313
+  },
+  {
+    "name": "p_0187",
+    "kind": "paragraph",
+    "default": "colour: Pantone 13-0858 TCX or similar;",
+    "location": "Paragraph 316",
+    "paragraph": 315
+  },
+  {
+    "name": "p_0188",
+    "kind": "paragraph",
+    "default": "the yellow knit is of the same quality as the grey version;",
+    "location": "Paragraph 317",
+    "paragraph": 316
+  },
+  {
+    "name": "p_0189",
+    "kind": "paragraph",
+    "default": "position: see size chart;",
+    "location": "Paragraph 318",
+    "paragraph": 317
+  },
+  {
+    "name": "p_0190",
+    "kind": "paragraph",
+    "default": "width:",
+    "location": "Paragraph 319",
+    "paragraph": 318
+  },
+  {
+    "name": "p_0191",
+    "kind": "paragraph",
+    "default": "2 cm ± 0.2 cm on the front and back;",
+    "location": "Paragraph 320",
+    "paragraph": 319
+  },
+  {
+    "name": "p_0192",
+    "kind": "paragraph",
+    "default": "1.5 cm ± 0.2 cm on the sleeves.",
+    "location": "Paragraph 321",
+    "paragraph": 320
+  },
+  {
+    "name": "p_0193",
+    "kind": "paragraph",
+    "default": "The yellow stripe on the sleeve and front/back panels is at a slight angle. The different",
+    "location": "Paragraph 322",
+    "paragraph": 321
+  },
+  {
+    "name": "p_0194",
+    "kind": "paragraph",
+    "default": "widths of the yellow line are necessary to ensure the stripe continues smoothly across the seam, as shown in the image below;",
+    "location": "Paragraph 323",
+    "paragraph": 322
+  },
+  {
+    "name": "p_0195",
+    "kind": "paragraph",
+    "default": "logos:",
+    "location": "Paragraph 326",
+    "paragraph": 325
+  },
+  {
+    "name": "p_0196",
+    "kind": "paragraph",
+    "default": "the left chest features the “De Lijn” logo, 2 cm ± 0.2 cm below the yellow stripe;",
+    "location": "Paragraph 327",
+    "paragraph": 326
+  },
+  {
+    "name": "p_0197",
+    "kind": "paragraph",
+    "default": "the right chest features the “Vigilis” logo, 2 cm ± 0.2 cm below the yellow stripe.",
+    "location": "Paragraph 330",
+    "paragraph": 329
+  },
+  {
+    "name": "p_0198",
+    "kind": "paragraph",
+    "default": "This “Vigilis” logo is only featured on the polo shirt where “SECURITY” is embroidered on the back;",
+    "location": "Paragraph 333",
+    "paragraph": 332
+  },
+  {
+    "name": "p_0199",
+    "kind": "paragraph",
+    "default": "the distance between the two logos is 16 cm for size L. This distance varies by size. Guide: 2XS: 12 cm, XS: 13 cm, S: 14 cm, M: 15 cm, L: 16 cm, XL: 17 cm, XXL: 18 cm, 3XL:",
+    "location": "Paragraph 334",
+    "paragraph": 333
+  },
+  {
+    "name": "p_0200",
+    "kind": "paragraph",
+    "default": "19 cm, 4XL: 20 cm, 5XL: 21 cm, 6XL: 22 cm;",
+    "location": "Paragraph 335",
+    "paragraph": 334
+  },
+  {
+    "name": "p_0201",
+    "kind": "paragraph",
+    "default": "Both the “De Lijn” logo and the Vigilis logo are provided by De Lijn.",
+    "location": "Paragraph 336",
+    "paragraph": 335
+  },
+  {
+    "name": "p_0202",
+    "kind": "paragraph",
+    "default": "For samples at the quotation stage, these logos must be requested from Wendy Samyn (wendy.samyn@delijn.be ).",
+    "location": "Paragraph 337",
+    "paragraph": 336
+  },
+  {
+    "name": "p_0203",
+    "kind": "paragraph",
+    "default": "For orders placed after the framework agreement has been awarded, the required number of Vigilis logos and De Lijn logos (proportional to the number of items ordered) will be supplied free of charge to the supplier by De Lijn, following a request by the supplier to Sarie Elst (sarie.elst@delijn.be );",
+    "location": "Paragraph 339",
+    "paragraph": 338
+  },
+  {
+    "name": "p_0204",
+    "kind": "paragraph",
+    "default": "‘SECURITY’ or ‘INTERVENTIE’ is embroidered on the back.",
+    "location": "Paragraph 340",
+    "paragraph": 339
+  },
+  {
+    "name": "p_0205",
+    "kind": "paragraph",
+    "default": "Colour: white;",
+    "location": "Paragraph 341",
+    "paragraph": 340
+  },
+  {
+    "name": "p_0206",
+    "kind": "paragraph",
+    "default": "Font:",
+    "location": "Paragraph 342",
+    "paragraph": 341
+  },
+  {
+    "name": "p_0207",
+    "kind": "paragraph",
+    "default": "SECURITY is in the specified font ‘Flanders Art Sans Bold’.",
+    "location": "Paragraph 343",
+    "paragraph": 342
+  },
+  {
+    "name": "p_0208",
+    "kind": "paragraph",
+    "default": "INTERVENTIE is in the specified font ‘Flanders Art Sans Bold Condensed’. The font can be requested from the Flemish Government.",
+    "location": "Paragraph 344",
+    "paragraph": 343
+  },
+  {
+    "name": "p_0209",
+    "kind": "paragraph",
+    "default": "position: 4 cm above the yellow line;",
+    "location": "Paragraph 345",
+    "paragraph": 344
+  },
+  {
+    "name": "p_0210",
+    "kind": "paragraph",
+    "default": "dimensions:",
+    "location": "Paragraph 346",
+    "paragraph": 345
+  },
+  {
+    "name": "p_0211",
+    "kind": "paragraph",
+    "default": "The embroidery must not cause irritation on direct contact with the skin.",
+    "location": "Paragraph 349",
+    "paragraph": 348
+  },
+  {
+    "name": "p_0212",
+    "kind": "paragraph",
+    "default": "The finish on the inside must be such that no hard or abrasive parts can be felt. The fabric must remain supple at the site of the embroidery.",
+    "location": "Paragraph 350",
+    "paragraph": 349
+  },
+  {
+    "name": "p_0213",
+    "kind": "paragraph",
+    "default": "Suggestion to avoid irritation:",
+    "location": "Paragraph 352",
+    "paragraph": 351
+  },
+  {
+    "name": "p_0214",
+    "kind": "paragraph",
+    "default": "Alternatives are permitted provided they do not cause irritation.",
+    "location": "Paragraph 355",
+    "paragraph": 354
+  },
+  {
+    "name": "p_0215",
+    "kind": "paragraph",
+    "default": "The supplier shall include the technical drawings with the quotation.",
+    "location": "Paragraph 357",
+    "paragraph": 356
+  },
+  {
+    "name": "p_0216",
+    "kind": "paragraph",
+    "default": "Firstly, the submitted samples are compared with the requested manufacturing specifications. If the samples do not meet these specifications, with the exception of the dimensions, the quotation is considered to be substantially non-compliant.",
+    "location": "Paragraph 359",
+    "paragraph": 358
+  },
+  {
+    "name": "p_0217",
+    "kind": "paragraph",
+    "default": "If the submitted samples meet the requested manufacturing specifications, with the exception of the dimensions, the samples are checked for:",
+    "location": "Paragraph 361",
+    "paragraph": 360
+  },
+  {
+    "name": "p_0218",
+    "kind": "paragraph",
+    "default": "the quality of the manufacture, namely the finish, seams, etc. These must be carried out in accordance with best practice;",
+    "location": "Paragraph 362",
+    "paragraph": 361
+  },
+  {
+    "name": "p_0219",
+    "kind": "paragraph",
+    "default": "the dimensions.",
+    "location": "Paragraph 363",
+    "paragraph": 362
+  },
+  {
+    "name": "p_0220",
+    "kind": "paragraph",
+    "default": "The tender samples submitted will also be subjected to laboratory tests. These laboratory tests will check:",
+    "location": "Paragraph 364",
+    "paragraph": 363
+  },
+  {
+    "name": "p_0221",
+    "kind": "paragraph",
+    "default": "seam slippage (ISO 13936-1) (force at 3 mm and 5 mm) on an existing seam (10 test specimens distributed across the various seams);",
+    "location": "Paragraph 365",
+    "paragraph": 364
+  },
+  {
+    "name": "p_0222",
+    "kind": "paragraph",
+    "default": "After 5 washes, no manufacturing defects should be present (such as excessive wrinkling or significant shrinkage of seams and stitching, detachment or blistering of any interlinings, detachment or fraying of stitching, etc.). The results described by the laboratory will be assessed on a reasonable basis. Minor manufacturing defects may be accepted.",
+    "location": "Paragraph 366",
+    "paragraph": 365
+  },
+  {
+    "name": "p_0223",
+    "kind": "paragraph",
+    "default": "Points will be awarded on the basis of these results, as specified in section 1.05 of these tender documents.",
+    "location": "Paragraph 367",
+    "paragraph": 366
+  },
+  {
+    "name": "p_0224",
+    "kind": "paragraph",
+    "default": "If, after 5 washes, manufacturing defects occur on the submitted samples, with the exception of minor manufacturing defects, the tender shall be declared substantially non-compliant.",
+    "location": "Paragraph 368",
+    "paragraph": 367
+  },
+  {
+    "name": "p_0225",
+    "kind": "paragraph",
+    "default": "If the tender does not meet the required standards regarding the dimensions specified in the manufacturing specifications, this will result in a negative score as set out in 1.05.",
+    "location": "Paragraph 369",
+    "paragraph": 368
+  },
+  {
+    "name": "p_0226",
+    "kind": "paragraph",
+    "default": "A maximum of 7 deviations will be accepted across the various items.",
+    "location": "Paragraph 370",
+    "paragraph": 369
+  },
+  {
+    "name": "p_0227",
+    "kind": "paragraph",
+    "default": "If there are more than 7 deviations across the various items, the tender shall be declared substantially non-compliant.",
+    "location": "Paragraph 371",
+    "paragraph": 370
+  },
+  {
+    "name": "p_0228",
+    "kind": "paragraph",
+    "default": "Care",
+    "location": "Paragraph 373",
+    "paragraph": 372
+  },
+  {
+    "name": "p_0229",
+    "kind": "paragraph",
+    "default": "The grey T-shirt must be machine-washed (not hand-washed). Washable at a minimum of 40°C.",
+    "location": "Paragraph 374",
+    "paragraph": 373
+  },
+  {
+    "name": "p_0230",
+    "kind": "paragraph",
+    "default": "The care instructions must be included in the quotation.",
+    "location": "Paragraph 375",
+    "paragraph": 374
+  },
+  {
+    "name": "p_0231",
+    "kind": "paragraph",
+    "default": "Size chart: Grey T-shirt for ticket inspectors",
+    "location": "Paragraph 396",
+    "paragraph": 395
+  },
+  {
+    "name": "p_0232",
+    "kind": "paragraph",
+    "default": "Flemish Transport Company - De Lijn",
+    "location": "Paragraph 397",
+    "paragraph": 396
+  },
+  {
+    "name": "p_0233",
+    "kind": "paragraph",
+    "default": "order number\tsheet number",
+    "location": "Paragraph 399",
+    "paragraph": 398
+  },
+  {
+    "name": "p_0234",
+    "kind": "paragraph",
+    "default": "202500231\t23",
+    "location": "Paragraph 400",
+    "paragraph": 399
+  },
+  {
+    "name": "t01_r01_c01",
+    "kind": "table_cell",
+    "default": "Fabric properties: basic knit polo shirt, white, driver’s style",
+    "table": 0,
+    "row": 0,
+    "column": 0,
+    "location": "Table 1, row 1, column 1"
+  },
+  {
+    "name": "t01_r01_c03",
+    "kind": "table_cell",
+    "default": "Standard according to technical specifications Part 3",
+    "table": 0,
+    "row": 0,
+    "column": 2,
+    "location": "Table 1, row 1, column 3"
+  },
+  {
+    "name": "t01_r01_c04",
+    "kind": "table_cell",
+    "default": "Score if value equals standard",
+    "table": 0,
+    "row": 0,
+    "column": 3,
+    "location": "Table 1, row 1, column 4"
+  },
+  {
+    "name": "t01_r01_c05",
+    "kind": "table_cell",
+    "default": "Additional score if value exceeds standard",
+    "table": 0,
+    "row": 0,
+    "column": 4,
+    "location": "Table 1, row 1, column 5"
+  },
+  {
+    "name": "t01_r02_c05",
+    "kind": "table_cell",
+    "default": "Not applicable",
+    "table": 0,
+    "row": 1,
+    "column": 4,
+    "location": "Table 1, row 2, column 5"
+  },
+  {
+    "name": "t01_r03_c05",
+    "kind": "table_cell",
+    "default": "3–4 = 5 points;\n4 or higher = 10 points",
+    "table": 0,
+    "row": 2,
+    "column": 4,
+    "location": "Table 1, row 3, column 5"
+  },
+  {
+    "name": "t01_r04_c04",
+    "kind": "table_cell",
+    "default": "10 points",
+    "table": 0,
+    "row": 3,
+    "column": 3,
+    "location": "Table 1, row 4, column 4"
+  },
+  {
+    "name": "t01_r04_c05",
+    "kind": "table_cell",
+    "default": "4–5 = 5 points; 5 = 10 points",
+    "table": 0,
+    "row": 3,
+    "column": 4,
+    "location": "Table 1, row 4, column 5"
+  },
+  {
+    "name": "t01_r05_c04",
+    "kind": "table_cell",
+    "default": "10 points",
+    "table": 0,
+    "row": 4,
+    "column": 3,
+    "location": "Table 1, row 5, column 4"
+  },
+  {
+    "name": "t01_r06_c04",
+    "kind": "table_cell",
+    "default": "5 points",
+    "table": 0,
+    "row": 5,
+    "column": 3,
+    "location": "Table 1, row 6, column 4"
+  },
+  {
+    "name": "t01_r07_c01",
+    "kind": "table_cell",
+    "default": "Rub fastness",
+    "table": 0,
+    "row": 6,
+    "column": 0,
+    "location": "Table 1, row 7, column 1"
+  },
+  {
+    "name": "t01_r07_c04",
+    "kind": "table_cell",
+    "default": "5 points",
+    "table": 0,
+    "row": 6,
+    "column": 3,
+    "location": "Table 1, row 7, column 4"
+  },
+  {
+    "name": "t01_r08_c03",
+    "kind": "table_cell",
+    "default": "Min. 4",
+    "table": 0,
+    "row": 7,
+    "column": 2,
+    "location": "Table 1, row 8, column 3"
+  },
+  {
+    "name": "t01_r09_c03",
+    "kind": "table_cell",
+    "default": "From 0% to -5%",
+    "table": 0,
+    "row": 8,
+    "column": 2,
+    "location": "Table 1, row 9, column 3"
+  },
+  {
+    "name": "t01_r10_c01",
+    "kind": "table_cell",
+    "default": "Dimensional stability",
+    "table": 0,
+    "row": 9,
+    "column": 0,
+    "location": "Table 1, row 10, column 1"
+  },
+  {
+    "name": "t01_r10_c03",
+    "kind": "table_cell",
+    "default": "From 0% to -5%",
+    "table": 0,
+    "row": 9,
+    "column": 2,
+    "location": "Table 1, row 10, column 3"
+  },
+  {
+    "name": "t02_r01_c01",
+    "kind": "table_cell",
+    "default": "Fabric properties: basic knit polo, grey, inspector",
+    "table": 1,
+    "row": 0,
+    "column": 0,
+    "location": "Table 2, row 1, column 1"
+  },
+  {
+    "name": "t02_r01_c03",
+    "kind": "table_cell",
+    "default": "Standard according to technical specifications Part 3",
+    "table": 1,
+    "row": 0,
+    "column": 2,
+    "location": "Table 2, row 1, column 3"
+  },
+  {
+    "name": "t02_r01_c04",
+    "kind": "table_cell",
+    "default": "Score if value is equal to standard",
+    "table": 1,
+    "row": 0,
+    "column": 3,
+    "location": "Table 2, row 1, column 4"
+  },
+  {
+    "name": "t02_r02_c01",
+    "kind": "table_cell",
+    "default": "Fabric weight",
+    "table": 1,
+    "row": 1,
+    "column": 0,
+    "location": "Table 2, row 2, column 1"
+  },
+  {
+    "name": "t02_r03_c01",
+    "kind": "table_cell",
+    "default": "Pilling – Pilling box after 14,400 revolutions",
+    "table": 1,
+    "row": 2,
+    "column": 0,
+    "location": "Table 2, row 3, column 1"
+  },
+  {
+    "name": "t02_r04_c01",
+    "kind": "table_cell",
+    "default": "Colour fastness",
+    "table": 1,
+    "row": 3,
+    "column": 0,
+    "location": "Table 2, row 4, column 1"
+  },
+  {
+    "name": "t02_r04_c05",
+    "kind": "table_cell",
+    "default": "4–5 = 5 points; 5 = 10 points",
+    "table": 1,
+    "row": 3,
+    "column": 4,
+    "location": "Table 2, row 4, column 5"
+  },
+  {
+    "name": "t02_r05_c01",
+    "kind": "table_cell",
+    "default": "Lightfastness",
+    "table": 1,
+    "row": 4,
+    "column": 0,
+    "location": "Table 2, row 5, column 1"
+  },
+  {
+    "name": "t02_r07_c01",
+    "kind": "table_cell",
+    "default": "",
+    "table": 1,
+    "row": 6,
+    "column": 0,
+    "location": "Table 2, row 7, column 1"
+  },
+  {
+    "name": "t02_r08_c01",
+    "kind": "table_cell",
+    "default": "Sweat resistance",
+    "table": 1,
+    "row": 7,
+    "column": 0,
+    "location": "Table 2, row 8, column 1"
+  },
+  {
+    "name": "t02_r09_c01",
+    "kind": "table_cell",
+    "default": "Dimensional stability",
+    "table": 1,
+    "row": 8,
+    "column": 0,
+    "location": "Table 2, row 9, column 1"
+  },
+  {
+    "name": "t02_r10_c05",
+    "kind": "table_cell",
+    "default": "5 points: from 0% to\n-3%",
+    "table": 1,
+    "row": 9,
+    "column": 4,
+    "location": "Table 2, row 10, column 5"
+  },
+  {
+    "name": "t03_r01_c01",
+    "kind": "table_cell",
+    "default": "Fabric properties of basic knitted T-shirt, grey, inspector",
+    "table": 2,
+    "row": 0,
+    "column": 0,
+    "location": "Table 3, row 1, column 1"
+  },
+  {
+    "name": "t03_r01_c03",
+    "kind": "table_cell",
+    "default": "Standard in accordance with technical specifications Part 3",
+    "table": 2,
+    "row": 0,
+    "column": 2,
+    "location": "Table 3, row 1, column 3"
+  },
+  {
+    "name": "t03_r01_c04",
+    "kind": "table_cell",
+    "default": "Score if the value is equal to the standard",
+    "table": 2,
+    "row": 0,
+    "column": 3,
+    "location": "Table 3, row 1, column 4"
+  },
+  {
+    "name": "t03_r01_c05",
+    "kind": "table_cell",
+    "default": "Additional score if value is greater than standard",
+    "table": 2,
+    "row": 0,
+    "column": 4,
+    "location": "Table 3, row 1, column 5"
+  },
+  {
+    "name": "t03_r02_c01",
+    "kind": "table_cell",
+    "default": "Fabric weight",
+    "table": 2,
+    "row": 1,
+    "column": 0,
+    "location": "Table 3, row 2, column 1"
+  },
+  {
+    "name": "t03_r03_c01",
+    "kind": "table_cell",
+    "default": "Pilling – Pilling box after 10,800 revolutions",
+    "table": 2,
+    "row": 2,
+    "column": 0,
+    "location": "Table 3, row 3, column 1"
+  },
+  {
+    "name": "t03_r04_c01",
+    "kind": "table_cell",
+    "default": "Colour fastness",
+    "table": 2,
+    "row": 3,
+    "column": 0,
+    "location": "Table 3, row 4, column 1"
+  },
+  {
+    "name": "t03_r04_c05",
+    "kind": "table_cell",
+    "default": "4–5 = 5 points; 5 = 10 points",
+    "table": 2,
+    "row": 3,
+    "column": 4,
+    "location": "Table 3, row 4, column 5"
+  },
+  {
+    "name": "t03_r05_c01",
+    "kind": "table_cell",
+    "default": "Lightfastness",
+    "table": 2,
+    "row": 4,
+    "column": 0,
+    "location": "Table 3, row 5, column 1"
+  },
+  {
+    "name": "t03_r07_c01",
+    "kind": "table_cell",
+    "default": "",
+    "table": 2,
+    "row": 6,
+    "column": 0,
+    "location": "Table 3, row 7, column 1"
+  },
+  {
+    "name": "t03_r08_c01",
+    "kind": "table_cell",
+    "default": "Sweat resistance",
+    "table": 2,
+    "row": 7,
+    "column": 0,
+    "location": "Table 3, row 8, column 1"
+  },
+  {
+    "name": "t03_r09_c01",
+    "kind": "table_cell",
+    "default": "Dimensional stability",
+    "table": 2,
+    "row": 8,
+    "column": 0,
+    "location": "Table 3, row 9, column 1"
+  },
+  {
+    "name": "t03_r10_c05",
+    "kind": "table_cell",
+    "default": "5 points: from 0% to\n-3%",
+    "table": 2,
+    "row": 9,
+    "column": 4,
+    "location": "Table 3, row 10, column 5"
+  },
+  {
+    "name": "t04_r01_c01",
+    "kind": "table_cell",
+    "default": "Fabric properties of basic white polo shirt for drivers",
+    "table": 3,
+    "row": 0,
+    "column": 0,
+    "location": "Table 4, row 1, column 1"
+  },
+  {
+    "name": "t04_r01_c03",
+    "kind": "table_cell",
+    "default": "Deviation from standard",
+    "table": 3,
+    "row": 0,
+    "column": 2,
+    "location": "Table 4, row 1, column 3"
+  },
+  {
+    "name": "t04_r01_c04",
+    "kind": "table_cell",
+    "default": "Negative score",
+    "table": 3,
+    "row": 0,
+    "column": 3,
+    "location": "Table 4, row 1, column 4"
+  },
+  {
+    "name": "t04_r02_c01",
+    "kind": "table_cell",
+    "default": "Fabric weight",
+    "table": 3,
+    "row": 1,
+    "column": 0,
+    "location": "Table 4, row 2, column 1"
+  },
+  {
+    "name": "t04_r03_c01",
+    "kind": "table_cell",
+    "default": "Pilling – Pilling box",
+    "table": 3,
+    "row": 2,
+    "column": 0,
+    "location": "Table 4, row 3, column 1"
+  },
+  {
+    "name": "t04_r03_c04",
+    "kind": "table_cell",
+    "default": "- 10 points",
+    "table": 3,
+    "row": 2,
+    "column": 3,
+    "location": "Table 4, row 3, column 4"
+  },
+  {
+    "name": "t04_r04_c01",
+    "kind": "table_cell",
+    "default": "Lightfastness",
+    "table": 3,
+    "row": 3,
+    "column": 0,
+    "location": "Table 4, row 4, column 1"
+  },
+  {
+    "name": "t04_r05_c01",
+    "kind": "table_cell",
+    "default": "Ironing resistance",
+    "table": 3,
+    "row": 4,
+    "column": 0,
+    "location": "Table 4, row 5, column 1"
+  },
+  {
+    "name": "t04_r06_c04",
+    "kind": "table_cell",
+    "default": "- 5 points",
+    "table": 3,
+    "row": 5,
+    "column": 3,
+    "location": "Table 4, row 6, column 4"
+  },
+  {
+    "name": "t04_r07_c01",
+    "kind": "table_cell",
+    "default": "Rub fastness",
+    "table": 3,
+    "row": 6,
+    "column": 0,
+    "location": "Table 4, row 7, column 1"
+  },
+  {
+    "name": "t04_r08_c01",
+    "kind": "table_cell",
+    "default": "Sweat resistance",
+    "table": 3,
+    "row": 7,
+    "column": 0,
+    "location": "Table 4, row 8, column 1"
+  },
+  {
+    "name": "t04_r09_c04",
+    "kind": "table_cell",
+    "default": "- 5 points",
+    "table": 3,
+    "row": 8,
+    "column": 3,
+    "location": "Table 4, row 9, column 4"
+  },
+  {
+    "name": "t04_r10_c01",
+    "kind": "table_cell",
+    "default": "",
+    "table": 3,
+    "row": 9,
+    "column": 0,
+    "location": "Table 4, row 10, column 1"
+  },
+  {
+    "name": "t05_r01_c01",
+    "kind": "table_cell",
+    "default": "Fabric properties: basic knit polo, grey, controller",
+    "table": 4,
+    "row": 0,
+    "column": 0,
+    "location": "Table 5, row 1, column 1"
+  },
+  {
+    "name": "t05_r01_c03",
+    "kind": "table_cell",
+    "default": "Deviation from standard",
+    "table": 4,
+    "row": 0,
+    "column": 2,
+    "location": "Table 5, row 1, column 3"
+  },
+  {
+    "name": "t05_r01_c04",
+    "kind": "table_cell",
+    "default": "Negative score",
+    "table": 4,
+    "row": 0,
+    "column": 3,
+    "location": "Table 5, row 1, column 4"
+  },
+  {
+    "name": "t05_r02_c01",
+    "kind": "table_cell",
+    "default": "Fabric weight",
+    "table": 4,
+    "row": 1,
+    "column": 0,
+    "location": "Table 5, row 2, column 1"
+  },
+  {
+    "name": "t05_r03_c01",
+    "kind": "table_cell",
+    "default": "Pilling – Pilling box",
+    "table": 4,
+    "row": 2,
+    "column": 0,
+    "location": "Table 5, row 3, column 1"
+  },
+  {
+    "name": "t05_r03_c04",
+    "kind": "table_cell",
+    "default": "- 10 points",
+    "table": 4,
+    "row": 2,
+    "column": 3,
+    "location": "Table 5, row 3, column 4"
+  },
+  {
+    "name": "t05_r05_c01",
+    "kind": "table_cell",
+    "default": "Lightfastness",
+    "table": 4,
+    "row": 4,
+    "column": 0,
+    "location": "Table 5, row 5, column 1"
+  },
+  {
+    "name": "t05_r06_c04",
+    "kind": "table_cell",
+    "default": "- 5 points",
+    "table": 4,
+    "row": 5,
+    "column": 3,
+    "location": "Table 5, row 6, column 4"
+  },
+  {
+    "name": "t05_r07_c01",
+    "kind": "table_cell",
+    "default": "",
+    "table": 4,
+    "row": 6,
+    "column": 0,
+    "location": "Table 5, row 7, column 1"
+  },
+  {
+    "name": "t05_r10_c01",
+    "kind": "table_cell",
+    "default": "",
+    "table": 4,
+    "row": 9,
+    "column": 0,
+    "location": "Table 5, row 10, column 1"
+  },
+  {
+    "name": "t06_r01_c01",
+    "kind": "table_cell",
+    "default": "Fabric properties of basic knitted grey T-shirt",
+    "table": 5,
+    "row": 0,
+    "column": 0,
+    "location": "Table 6, row 1, column 1"
+  },
+  {
+    "name": "t06_r01_c03",
+    "kind": "table_cell",
+    "default": "Deviation from standard",
+    "table": 5,
+    "row": 0,
+    "column": 2,
+    "location": "Table 6, row 1, column 3"
+  },
+  {
+    "name": "t06_r01_c04",
+    "kind": "table_cell",
+    "default": "Negative score",
+    "table": 5,
+    "row": 0,
+    "column": 3,
+    "location": "Table 6, row 1, column 4"
+  },
+  {
+    "name": "t06_r02_c04",
+    "kind": "table_cell",
+    "default": "- 10 points",
+    "table": 5,
+    "row": 1,
+    "column": 3,
+    "location": "Table 6, row 2, column 4"
+  },
+  {
+    "name": "t06_r04_c04",
+    "kind": "table_cell",
+    "default": "- 10 points",
+    "table": 5,
+    "row": 3,
+    "column": 3,
+    "location": "Table 6, row 4, column 4"
+  },
+  {
+    "name": "t06_r05_c04",
+    "kind": "table_cell",
+    "default": "- 10 points",
+    "table": 5,
+    "row": 4,
+    "column": 3,
+    "location": "Table 6, row 5, column 4"
+  },
+  {
+    "name": "t06_r06_c03",
+    "kind": "table_cell",
+    "default": "3–4",
+    "table": 5,
+    "row": 5,
+    "column": 2,
+    "location": "Table 6, row 6, column 3"
+  },
+  {
+    "name": "t06_r06_c04",
+    "kind": "table_cell",
+    "default": "- 5 points",
+    "table": 5,
+    "row": 5,
+    "column": 3,
+    "location": "Table 6, row 6, column 4"
+  },
+  {
+    "name": "t06_r07_c01",
+    "kind": "table_cell",
+    "default": "Rub fastness",
+    "table": 5,
+    "row": 6,
+    "column": 0,
+    "location": "Table 6, row 7, column 1"
+  },
+  {
+    "name": "t06_r07_c03",
+    "kind": "table_cell",
+    "default": "3-4",
+    "table": 5,
+    "row": 6,
+    "column": 2,
+    "location": "Table 6, row 7, column 3"
+  },
+  {
+    "name": "t06_r08_c03",
+    "kind": "table_cell",
+    "default": "3-4",
+    "table": 5,
+    "row": 7,
+    "column": 2,
+    "location": "Table 6, row 8, column 3"
+  },
+  {
+    "name": "t06_r09_c02",
+    "kind": "table_cell",
+    "default": "Length",
+    "table": 5,
+    "row": 8,
+    "column": 1,
+    "location": "Table 6, row 9, column 2"
+  },
+  {
+    "name": "t06_r09_c04",
+    "kind": "table_cell",
+    "default": "- 5 points",
+    "table": 5,
+    "row": 8,
+    "column": 3,
+    "location": "Table 6, row 9, column 4"
+  },
+  {
+    "name": "t06_r10_c01",
+    "kind": "table_cell",
+    "default": "Dimensional stability",
+    "table": 5,
+    "row": 9,
+    "column": 0,
+    "location": "Table 6, row 10, column 1"
+  },
+  {
+    "name": "t06_r10_c02",
+    "kind": "table_cell",
+    "default": "width",
+    "table": 5,
+    "row": 9,
+    "column": 1,
+    "location": "Table 6, row 10, column 2"
+  },
+  {
+    "name": "t07_r01_c01",
+    "kind": "table_cell",
+    "default": "Properties of finished item: white polo shirt for drivers",
+    "table": 6,
+    "row": 0,
+    "column": 0,
+    "location": "Table 7, row 1, column 1"
+  },
+  {
+    "name": "t07_r01_c03",
+    "kind": "table_cell",
+    "default": "Standard according to technical specifications Part 3",
+    "table": 6,
+    "row": 0,
+    "column": 2,
+    "location": "Table 7, row 1, column 3"
+  },
+  {
+    "name": "t07_r01_c04",
+    "kind": "table_cell",
+    "default": "Score if value matches standard",
+    "table": 6,
+    "row": 0,
+    "column": 3,
+    "location": "Table 7, row 1, column 4"
+  },
+  {
+    "name": "t07_r02_c01",
+    "kind": "table_cell",
+    "default": "Seam shift",
+    "table": 6,
+    "row": 1,
+    "column": 0,
+    "location": "Table 7, row 2, column 1"
+  },
+  {
+    "name": "t07_r02_c04",
+    "kind": "table_cell",
+    "default": "Rule of proportionality* maximum 5 points",
+    "table": 6,
+    "row": 1,
+    "column": 3,
+    "location": "Table 7, row 2, column 4"
+  },
+  {
+    "name": "t07_r03_c04",
+    "kind": "table_cell",
+    "default": "Rule of proportionality* maximum 5 points",
+    "table": 6,
+    "row": 2,
+    "column": 3,
+    "location": "Table 7, row 3, column 4"
+  },
+  {
+    "name": "t07_r04_c04",
+    "kind": "table_cell",
+    "default": "5 points",
+    "table": 6,
+    "row": 3,
+    "column": 3,
+    "location": "Table 7, row 4, column 4"
+  },
+  {
+    "name": "t07_r05_c01",
+    "kind": "table_cell",
+    "default": "",
+    "table": 6,
+    "row": 4,
+    "column": 0,
+    "location": "Table 7, row 5, column 1"
+  },
+  {
+    "name": "t08_r01_c01",
+    "kind": "table_cell",
+    "default": "Features of the finished product: grey polo shirt",
+    "table": 7,
+    "row": 0,
+    "column": 0,
+    "location": "Table 8, row 1, column 1"
+  },
+  {
+    "name": "t08_r01_c03",
+    "kind": "table_cell",
+    "default": "Standard according to technical specifications Part 3",
+    "table": 7,
+    "row": 0,
+    "column": 2,
+    "location": "Table 8, row 1, column 3"
+  },
+  {
+    "name": "t08_r01_c04",
+    "kind": "table_cell",
+    "default": "Score if value is equal to standard",
+    "table": 7,
+    "row": 0,
+    "column": 3,
+    "location": "Table 8, row 1, column 4"
+  },
+  {
+    "name": "t08_r02_c01",
+    "kind": "table_cell",
+    "default": "Seam shift",
+    "table": 7,
+    "row": 1,
+    "column": 0,
+    "location": "Table 8, row 2, column 1"
+  },
+  {
+    "name": "t08_r02_c04",
+    "kind": "table_cell",
+    "default": "Rule of proportionality* maximum 5 points",
+    "table": 7,
+    "row": 1,
+    "column": 3,
+    "location": "Table 8, row 2, column 4"
+  },
+  {
+    "name": "t08_r03_c04",
+    "kind": "table_cell",
+    "default": "Rule of proportionality* maximum 5 points",
+    "table": 7,
+    "row": 2,
+    "column": 3,
+    "location": "Table 8, row 3, column 4"
+  },
+  {
+    "name": "t08_r04_c04",
+    "kind": "table_cell",
+    "default": "10 points",
+    "table": 7,
+    "row": 3,
+    "column": 3,
+    "location": "Table 8, row 4, column 4"
+  },
+  {
+    "name": "t08_r05_c04",
+    "kind": "table_cell",
+    "default": "10 points",
+    "table": 7,
+    "row": 4,
+    "column": 3,
+    "location": "Table 8, row 5, column 4"
+  },
+  {
+    "name": "t08_r06_c01",
+    "kind": "table_cell",
+    "default": "",
+    "table": 7,
+    "row": 5,
+    "column": 0,
+    "location": "Table 8, row 6, column 1"
+  },
+  {
+    "name": "t09_r01_c03",
+    "kind": "table_cell",
+    "default": "4 cm",
+    "table": 8,
+    "row": 0,
+    "column": 2,
+    "location": "Table 9, row 1, column 3"
+  },
+  {
+    "name": "t09_r01_c04",
+    "kind": "table_cell",
+    "default": "10 points",
+    "table": 8,
+    "row": 0,
+    "column": 3,
+    "location": "Table 9, row 1, column 4"
+  },
+  {
+    "name": "t10_r01_c01",
+    "kind": "table_cell",
+    "default": "Features of the finished item: T-shirt for inspectors",
+    "table": 9,
+    "row": 0,
+    "column": 0,
+    "location": "Table 10, row 1, column 1"
+  },
+  {
+    "name": "t10_r01_c03",
+    "kind": "table_cell",
+    "default": "Standard according to technical specifications Part 3",
+    "table": 9,
+    "row": 0,
+    "column": 2,
+    "location": "Table 10, row 1, column 3"
+  },
+  {
+    "name": "t10_r01_c04",
+    "kind": "table_cell",
+    "default": "Score if value is equal to standard",
+    "table": 9,
+    "row": 0,
+    "column": 3,
+    "location": "Table 10, row 1, column 4"
+  },
+  {
+    "name": "t10_r02_c01",
+    "kind": "table_cell",
+    "default": "Seam shift",
+    "table": 9,
+    "row": 1,
+    "column": 0,
+    "location": "Table 10, row 2, column 1"
+  },
+  {
+    "name": "t10_r02_c04",
+    "kind": "table_cell",
+    "default": "Rule of proportionality* maximum 5 points",
+    "table": 9,
+    "row": 1,
+    "column": 3,
+    "location": "Table 10, row 2, column 4"
+  },
+  {
+    "name": "t10_r03_c04",
+    "kind": "table_cell",
+    "default": "Rule of proportionality* maximum 5 points",
+    "table": 9,
+    "row": 2,
+    "column": 3,
+    "location": "Table 10, row 3, column 4"
+  },
+  {
+    "name": "t10_r04_c04",
+    "kind": "table_cell",
+    "default": "10 points",
+    "table": 9,
+    "row": 3,
+    "column": 3,
+    "location": "Table 10, row 4, column 4"
+  },
+  {
+    "name": "t10_r05_c04",
+    "kind": "table_cell",
+    "default": "10 points",
+    "table": 9,
+    "row": 4,
+    "column": 3,
+    "location": "Table 10, row 5, column 4"
+  },
+  {
+    "name": "t10_r07_c04",
+    "kind": "table_cell",
+    "default": "10 points",
+    "table": 9,
+    "row": 6,
+    "column": 3,
+    "location": "Table 10, row 7, column 4"
+  },
+  {
+    "name": "t10_r08_c01",
+    "kind": "table_cell",
+    "default": "",
+    "table": 9,
+    "row": 7,
+    "column": 0,
+    "location": "Table 10, row 8, column 1"
+  },
+  {
+    "name": "t11_r01_c02",
+    "kind": "table_cell",
+    "default": "Negative score",
+    "table": 10,
+    "row": 0,
+    "column": 1,
+    "location": "Table 11, row 1, column 2"
+  },
+  {
+    "name": "t11_r02_c01",
+    "kind": "table_cell",
+    "default": "Any deviation from a ‘logo dimension’ or a ‘manufacturing dimension’ listed in the three tables above",
+    "table": 10,
+    "row": 1,
+    "column": 0,
+    "location": "Table 11, row 2, column 1"
+  },
+  {
+    "name": "t11_r03_c01",
+    "kind": "table_cell",
+    "default": "Size chart for white driver’s polo shirt: any deviation from a specific dimension (A, B, C, D, E, G, H, I, J), in addition to the specified tolerances",
+    "table": 10,
+    "row": 2,
+    "column": 0,
+    "location": "Table 11, row 3, column 1"
+  },
+  {
+    "name": "t11_r04_c01",
+    "kind": "table_cell",
+    "default": "Size chart for grey polo shirt for driver supervisor: any deviation from a specific measurement (A, B, C, D, E, L) beyond the specified tolerances",
+    "table": 10,
+    "row": 3,
+    "column": 0,
+    "location": "Table 11, row 4, column 1"
+  },
+  {
+    "name": "t11_r05_c01",
+    "kind": "table_cell",
+    "default": "Size chart for grey inspector T-shirt: any deviation from a specific measurement (A, C, G, I, F, L) beyond the specified tolerances",
+    "table": 10,
+    "row": 4,
+    "column": 0,
+    "location": "Table 11, row 5, column 1"
+  },
+  {
+    "name": "t12_r01_c01",
+    "kind": "table_cell",
+    "default": "Fabric properties of the basic knit fabric for the white driver’s polo shirt",
+    "table": 11,
+    "row": 0,
+    "column": 0,
+    "location": "Table 12, row 1, column 1"
+  },
+  {
+    "name": "t12_r01_c03",
+    "kind": "table_cell",
+    "default": "Basic knit fabric Established standards",
+    "table": 11,
+    "row": 0,
+    "column": 2,
+    "location": "Table 12, row 1, column 3"
+  },
+  {
+    "name": "t12_r01_c04",
+    "kind": "table_cell",
+    "default": "Basic knit Minimum requirements",
+    "table": 11,
+    "row": 0,
+    "column": 3,
+    "location": "Table 12, row 1, column 4"
+  },
+  {
+    "name": "t12_r02_c01",
+    "kind": "table_cell",
+    "default": "Weight (ISO 3801) g/m²\n(in standard atmosphere 20°C, 65% RH)",
+    "table": 11,
+    "row": 1,
+    "column": 0,
+    "location": "Table 12, row 2, column 1"
+  },
+  {
+    "name": "t12_r03_c01",
+    "kind": "table_cell",
+    "default": "Composition (ISO 1833)",
+    "table": 11,
+    "row": 2,
+    "column": 0,
+    "location": "Table 12, row 3, column 1"
+  },
+  {
+    "name": "t12_r03_c04",
+    "kind": "table_cell",
+    "default": "Same as specified standard",
+    "table": 11,
+    "row": 2,
+    "column": 3,
+    "location": "Table 12, row 3, column 4"
+  },
+  {
+    "name": "t12_r04_c01",
+    "kind": "table_cell",
+    "default": "Knit",
+    "table": 11,
+    "row": 3,
+    "column": 0,
+    "location": "Table 12, row 4, column 1"
+  },
+  {
+    "name": "t12_r07_c01",
+    "kind": "table_cell",
+    "default": "Lightfastness (EN ISO 105-B02)",
+    "table": 11,
+    "row": 6,
+    "column": 0,
+    "location": "Table 12, row 7, column 1"
+  },
+  {
+    "name": "t12_r08_c01",
+    "kind": "table_cell",
+    "default": "Ironing fastness (EN ISO 105-X11)",
+    "table": 11,
+    "row": 7,
+    "column": 0,
+    "location": "Table 12, row 8, column 1"
+  },
+  {
+    "name": "t12_r09_c01",
+    "kind": "table_cell",
+    "default": "Rub fastness",
+    "table": 11,
+    "row": 8,
+    "column": 0,
+    "location": "Table 12, row 9, column 1"
+  },
+  {
+    "name": "t12_r09_c04",
+    "kind": "table_cell",
+    "default": "3–4",
+    "table": 11,
+    "row": 8,
+    "column": 3,
+    "location": "Table 12, row 9, column 4"
+  },
+  {
+    "name": "t12_r10_c01",
+    "kind": "table_cell",
+    "default": "(EN ISO 015-X12)",
+    "table": 11,
+    "row": 9,
+    "column": 0,
+    "location": "Table 12, row 10, column 1"
+  },
+  {
+    "name": "t12_r11_c01",
+    "kind": "table_cell",
+    "default": "Sweat resistance (alkaline and acidic) (EN ISO 105-E04)",
+    "table": 11,
+    "row": 10,
+    "column": 0,
+    "location": "Table 12, row 11, column 1"
+  },
+  {
+    "name": "t12_r12_c01",
+    "kind": "table_cell",
+    "default": "Dimensional stability when washed\nafter 1 wash",
+    "table": 11,
+    "row": 11,
+    "column": 0,
+    "location": "Table 12, row 12, column 1"
+  },
+  {
+    "name": "t12_r13_c01",
+    "kind": "table_cell",
+    "default": "(EN ISO 6330)",
+    "table": 11,
+    "row": 12,
+    "column": 0,
+    "location": "Table 12, row 13, column 1"
+  },
+  {
+    "name": "t12_r13_c03",
+    "kind": "table_cell",
+    "default": "From 0% to -5%",
+    "table": 11,
+    "row": 12,
+    "column": 2,
+    "location": "Table 12, row 13, column 3"
+  },
+  {
+    "name": "t12_r13_c04",
+    "kind": "table_cell",
+    "default": "From 3% to -5%",
+    "table": 11,
+    "row": 12,
+    "column": 3,
+    "location": "Table 12, row 13, column 4"
+  },
+  {
+    "name": "t12_r14_c01",
+    "kind": "table_cell",
+    "default": "width",
+    "table": 11,
+    "row": 13,
+    "column": 0,
+    "location": "Table 12, row 14, column 1"
+  },
+  {
+    "name": "t13_r01_c02",
+    "kind": "table_cell",
+    "default": "WHITE POLO SHIRT FOR DRIVERS",
+    "table": 12,
+    "row": 0,
+    "column": 1,
+    "location": "Table 13, row 1, column 2"
+  },
+  {
+    "name": "t13_r01_c03",
+    "kind": "table_cell",
+    "default": "XS",
+    "table": 12,
+    "row": 0,
+    "column": 2,
+    "location": "Table 13, row 1, column 3"
+  },
+  {
+    "name": "t13_r01_c04",
+    "kind": "table_cell",
+    "default": "S",
+    "table": 12,
+    "row": 0,
+    "column": 3,
+    "location": "Table 13, row 1, column 4"
+  },
+  {
+    "name": "t13_r01_c05",
+    "kind": "table_cell",
+    "default": "M",
+    "table": 12,
+    "row": 0,
+    "column": 4,
+    "location": "Table 13, row 1, column 5"
+  },
+  {
+    "name": "t13_r01_c06",
+    "kind": "table_cell",
+    "default": "L",
+    "table": 12,
+    "row": 0,
+    "column": 5,
+    "location": "Table 13, row 1, column 6"
+  },
+  {
+    "name": "t13_r01_c07",
+    "kind": "table_cell",
+    "default": "XL",
+    "table": 12,
+    "row": 0,
+    "column": 6,
+    "location": "Table 13, row 1, column 7"
+  },
+  {
+    "name": "t13_r01_c08",
+    "kind": "table_cell",
+    "default": "2XL",
+    "table": 12,
+    "row": 0,
+    "column": 7,
+    "location": "Table 13, row 1, column 8"
+  },
+  {
+    "name": "t13_r01_c09",
+    "kind": "table_cell",
+    "default": "3XL",
+    "table": 12,
+    "row": 0,
+    "column": 8,
+    "location": "Table 13, row 1, column 9"
+  },
+  {
+    "name": "t13_r01_c10",
+    "kind": "table_cell",
+    "default": "4XL",
+    "table": 12,
+    "row": 0,
+    "column": 9,
+    "location": "Table 13, row 1, column 10"
+  },
+  {
+    "name": "t13_r01_c11",
+    "kind": "table_cell",
+    "default": "5XL",
+    "table": 12,
+    "row": 0,
+    "column": 10,
+    "location": "Table 13, row 1, column 11"
+  },
+  {
+    "name": "t13_r01_c12",
+    "kind": "table_cell",
+    "default": "6XL",
+    "table": 12,
+    "row": 0,
+    "column": 11,
+    "location": "Table 13, row 1, column 12"
+  },
+  {
+    "name": "t13_r01_c13",
+    "kind": "table_cell",
+    "default": "Tolerance",
+    "table": 12,
+    "row": 0,
+    "column": 12,
+    "location": "Table 13, row 1, column 13"
+  },
+  {
+    "name": "t13_r02_c01",
+    "kind": "table_cell",
+    "default": "A",
+    "table": 12,
+    "row": 1,
+    "column": 0,
+    "location": "Table 13, row 2, column 1"
+  },
+  {
+    "name": "t13_r02_c14",
+    "kind": "table_cell",
+    "default": "+ 1.5",
+    "table": 12,
+    "row": 1,
+    "column": 13,
+    "location": "Table 13, row 2, column 14"
+  },
+  {
+    "name": "t13_r03_c14",
+    "kind": "table_cell",
+    "default": "+ 1",
+    "table": 12,
+    "row": 2,
+    "column": 13,
+    "location": "Table 13, row 3, column 14"
+  },
+  {
+    "name": "t13_r04_c14",
+    "kind": "table_cell",
+    "default": "+ 1.5",
+    "table": 12,
+    "row": 3,
+    "column": 13,
+    "location": "Table 13, row 4, column 14"
+  },
+  {
+    "name": "t13_r05_c14",
+    "kind": "table_cell",
+    "default": "+ 2",
+    "table": 12,
+    "row": 4,
+    "column": 13,
+    "location": "Table 13, row 5, column 14"
+  },
+  {
+    "name": "t13_r06_c14",
+    "kind": "table_cell",
+    "default": "+ 1",
+    "table": 12,
+    "row": 5,
+    "column": 13,
+    "location": "Table 13, row 6, column 14"
+  },
+  {
+    "name": "t13_r07_c14",
+    "kind": "table_cell",
+    "default": "+ 0.5",
+    "table": 12,
+    "row": 6,
+    "column": 13,
+    "location": "Table 13, row 7, column 14"
+  },
+  {
+    "name": "t13_r08_c14",
+    "kind": "table_cell",
+    "default": "+ 0.5",
+    "table": 12,
+    "row": 7,
+    "column": 13,
+    "location": "Table 13, row 8, column 14"
+  },
+  {
+    "name": "t13_r09_c14",
+    "kind": "table_cell",
+    "default": "+ 0.5",
+    "table": 12,
+    "row": 8,
+    "column": 13,
+    "location": "Table 13, row 9, column 14"
+  },
+  {
+    "name": "t14_r01_c01",
+    "kind": "table_cell",
+    "default": "Fabric properties of the basic knit polo grey supervisor",
+    "table": 13,
+    "row": 0,
+    "column": 0,
+    "location": "Table 14, row 1, column 1"
+  },
+  {
+    "name": "t14_r01_c03",
+    "kind": "table_cell",
+    "default": "Base knit Established standards",
+    "table": 13,
+    "row": 0,
+    "column": 2,
+    "location": "Table 14, row 1, column 3"
+  },
+  {
+    "name": "t14_r01_c04",
+    "kind": "table_cell",
+    "default": "Base knit Minimum requirements",
+    "table": 13,
+    "row": 0,
+    "column": 3,
+    "location": "Table 14, row 1, column 4"
+  },
+  {
+    "name": "t14_r02_c01",
+    "kind": "table_cell",
+    "default": "Weight (ISO 3801) g/m²\n(in standard atmosphere 20°C, 65% RH)",
+    "table": 13,
+    "row": 1,
+    "column": 0,
+    "location": "Table 14, row 2, column 1"
+  },
+  {
+    "name": "t14_r03_c03",
+    "kind": "table_cell",
+    "default": "50% cotton - 50% polyester",
+    "table": 13,
+    "row": 2,
+    "column": 2,
+    "location": "Table 14, row 3, column 3"
+  },
+  {
+    "name": "t14_r04_c03",
+    "kind": "table_cell",
+    "default": "Piqué",
+    "table": 13,
+    "row": 3,
+    "column": 2,
+    "location": "Table 14, row 4, column 3"
+  },
+  {
+    "name": "t14_r05_c03",
+    "kind": "table_cell",
+    "default": "28 to 30 days",
+    "table": 13,
+    "row": 4,
+    "column": 2,
+    "location": "Table 14, row 5, column 3"
+  },
+  {
+    "name": "t14_r06_c03",
+    "kind": "table_cell",
+    "default": "Based on the sample sent sample",
+    "table": 13,
+    "row": 5,
+    "column": 2,
+    "location": "Table 14, row 6, column 3"
+  },
+  {
+    "name": "t14_r07_c03",
+    "kind": "table_cell",
+    "default": "As per the sample sent. Pantone colour guidelines:\nGrey: Pantone 18-0503 TCX or bena-derend\nYellow: Pantone 13-0858 TCX or similar similar",
+    "table": 13,
+    "row": 6,
+    "column": 2,
+    "location": "Table 14, row 7, column 3"
+  },
+  {
+    "name": "t14_r08_c03",
+    "kind": "table_cell",
+    "default": "Minimum 3 after 14,400 revolutions",
+    "table": 13,
+    "row": 7,
+    "column": 2,
+    "location": "Table 14, row 8, column 3"
+  },
+  {
+    "name": "t14_r08_c04",
+    "kind": "table_cell",
+    "default": "2–3 after 14,400 revolutions",
+    "table": 13,
+    "row": 7,
+    "column": 3,
+    "location": "Table 14, row 8, column 4"
+  },
+  {
+    "name": "t14_r09_c03",
+    "kind": "table_cell",
+    "default": "Min. 4",
+    "table": 13,
+    "row": 8,
+    "column": 2,
+    "location": "Table 14, row 9, column 3"
+  },
+  {
+    "name": "t14_r10_c03",
+    "kind": "table_cell",
+    "default": "Min. 4",
+    "table": 13,
+    "row": 9,
+    "column": 2,
+    "location": "Table 14, row 10, column 3"
+  },
+  {
+    "name": "t14_r11_c04",
+    "kind": "table_cell",
+    "default": "3–4",
+    "table": 13,
+    "row": 10,
+    "column": 3,
+    "location": "Table 14, row 11, column 4"
+  },
+  {
+    "name": "t14_r12_c02",
+    "kind": "table_cell",
+    "default": "wet",
+    "table": 13,
+    "row": 11,
+    "column": 1,
+    "location": "Table 14, row 12, column 2"
+  },
+  {
+    "name": "t14_r13_c03",
+    "kind": "table_cell",
+    "default": "Min. 4",
+    "table": 13,
+    "row": 12,
+    "column": 2,
+    "location": "Table 14, row 13, column 3"
+  },
+  {
+    "name": "t14_r15_c02",
+    "kind": "table_cell",
+    "default": "Length",
+    "table": 13,
+    "row": 14,
+    "column": 1,
+    "location": "Table 14, row 15, column 2"
+  },
+  {
+    "name": "t14_r16_c03",
+    "kind": "table_cell",
+    "default": "From 0% to -5%",
+    "table": 13,
+    "row": 15,
+    "column": 2,
+    "location": "Table 14, row 16, column 3"
+  },
+  {
+    "name": "t15_r01_c02",
+    "kind": "table_cell",
+    "default": "GREY POLO SHIRT FOR TICKET INSPECTOR",
+    "table": 14,
+    "row": 0,
+    "column": 1,
+    "location": "Table 15, row 1, column 2"
+  },
+  {
+    "name": "t15_r01_c03",
+    "kind": "table_cell",
+    "default": "XXS",
+    "table": 14,
+    "row": 0,
+    "column": 2,
+    "location": "Table 15, row 1, column 3"
+  },
+  {
+    "name": "t15_r01_c04",
+    "kind": "table_cell",
+    "default": "XS",
+    "table": 14,
+    "row": 0,
+    "column": 3,
+    "location": "Table 15, row 1, column 4"
+  },
+  {
+    "name": "t15_r01_c05",
+    "kind": "table_cell",
+    "default": "S",
+    "table": 14,
+    "row": 0,
+    "column": 4,
+    "location": "Table 15, row 1, column 5"
+  },
+  {
+    "name": "t15_r01_c06",
+    "kind": "table_cell",
+    "default": "M",
+    "table": 14,
+    "row": 0,
+    "column": 5,
+    "location": "Table 15, row 1, column 6"
+  },
+  {
+    "name": "t15_r01_c07",
+    "kind": "table_cell",
+    "default": "L",
+    "table": 14,
+    "row": 0,
+    "column": 6,
+    "location": "Table 15, row 1, column 7"
+  },
+  {
+    "name": "t15_r01_c08",
+    "kind": "table_cell",
+    "default": "XL",
+    "table": 14,
+    "row": 0,
+    "column": 7,
+    "location": "Table 15, row 1, column 8"
+  },
+  {
+    "name": "t15_r01_c09",
+    "kind": "table_cell",
+    "default": "2XL",
+    "table": 14,
+    "row": 0,
+    "column": 8,
+    "location": "Table 15, row 1, column 9"
+  },
+  {
+    "name": "t15_r01_c10",
+    "kind": "table_cell",
+    "default": "3XL",
+    "table": 14,
+    "row": 0,
+    "column": 9,
+    "location": "Table 15, row 1, column 10"
+  },
+  {
+    "name": "t15_r01_c11",
+    "kind": "table_cell",
+    "default": "4XL",
+    "table": 14,
+    "row": 0,
+    "column": 10,
+    "location": "Table 15, row 1, column 11"
+  },
+  {
+    "name": "t15_r01_c12",
+    "kind": "table_cell",
+    "default": "5XL",
+    "table": 14,
+    "row": 0,
+    "column": 11,
+    "location": "Table 15, row 1, column 12"
+  },
+  {
+    "name": "t15_r01_c13",
+    "kind": "table_cell",
+    "default": "6XL",
+    "table": 14,
+    "row": 0,
+    "column": 12,
+    "location": "Table 15, row 1, column 13"
+  },
+  {
+    "name": "t15_r01_c14",
+    "kind": "table_cell",
+    "default": "Tolerance",
+    "table": 14,
+    "row": 0,
+    "column": 13,
+    "location": "Table 15, row 1, column 14"
+  },
+  {
+    "name": "t15_r02_c01",
+    "kind": "table_cell",
+    "default": "A",
+    "table": 14,
+    "row": 1,
+    "column": 0,
+    "location": "Table 15, row 2, column 1"
+  },
+  {
+    "name": "t15_r02_c15",
+    "kind": "table_cell",
+    "default": "+ 1.5",
+    "table": 14,
+    "row": 1,
+    "column": 14,
+    "location": "Table 15, row 2, column 15"
+  },
+  {
+    "name": "t15_r03_c01",
+    "kind": "table_cell",
+    "default": "B",
+    "table": 14,
+    "row": 2,
+    "column": 0,
+    "location": "Table 15, row 3, column 1"
+  },
+  {
+    "name": "t15_r04_c01",
+    "kind": "table_cell",
+    "default": "C",
+    "table": 14,
+    "row": 3,
+    "column": 0,
+    "location": "Table 15, row 4, column 1"
+  },
+  {
+    "name": "t15_r05_c01",
+    "kind": "table_cell",
+    "default": "D",
+    "table": 14,
+    "row": 4,
+    "column": 0,
+    "location": "Table 15, row 5, column 1"
+  },
+  {
+    "name": "t15_r06_c01",
+    "kind": "table_cell",
+    "default": "E",
+    "table": 14,
+    "row": 5,
+    "column": 0,
+    "location": "Table 15, row 6, column 1"
+  },
+  {
+    "name": "t15_r07_c01",
+    "kind": "table_cell",
+    "default": "L",
+    "table": 14,
+    "row": 6,
+    "column": 0,
+    "location": "Table 15, row 7, column 1"
+  },
+  {
+    "name": "t16_r01_c01",
+    "kind": "table_cell",
+    "default": "Fabric properties of the basic knit fabric for the grey security inspector T-shirt",
+    "table": 15,
+    "row": 0,
+    "column": 0,
+    "location": "Table 16, row 1, column 1"
+  },
+  {
+    "name": "t16_r01_c03",
+    "kind": "table_cell",
+    "default": "Basic knitwear Established standards",
+    "table": 15,
+    "row": 0,
+    "column": 2,
+    "location": "Table 16, row 1, column 3"
+  },
+  {
+    "name": "t16_r01_c04",
+    "kind": "table_cell",
+    "default": "Base knit Minimum requirements",
+    "table": 15,
+    "row": 0,
+    "column": 3,
+    "location": "Table 16, row 1, column 4"
+  },
+  {
+    "name": "t16_r02_c01",
+    "kind": "table_cell",
+    "default": "Weight (ISO 3801) g/m²\n(in standard atmospheric conditions: 20°C, 65% RH)",
+    "table": 15,
+    "row": 1,
+    "column": 0,
+    "location": "Table 16, row 2, column 1"
+  },
+  {
+    "name": "t16_r03_c01",
+    "kind": "table_cell",
+    "default": "Composition (ISO 1833)",
+    "table": 15,
+    "row": 2,
+    "column": 0,
+    "location": "Table 16, row 3, column 1"
+  },
+  {
+    "name": "t16_r03_c04",
+    "kind": "table_cell",
+    "default": "Same as specified standard",
+    "table": 15,
+    "row": 2,
+    "column": 3,
+    "location": "Table 16, row 3, column 4"
+  },
+  {
+    "name": "t16_r04_c01",
+    "kind": "table_cell",
+    "default": "Knit",
+    "table": 15,
+    "row": 3,
+    "column": 0,
+    "location": "Table 16, row 4, column 1"
+  },
+  {
+    "name": "t16_r05_c01",
+    "kind": "table_cell",
+    "default": "Gauge",
+    "table": 15,
+    "row": 4,
+    "column": 0,
+    "location": "Table 16, row 5, column 1"
+  },
+  {
+    "name": "t16_r07_c01",
+    "kind": "table_cell",
+    "default": "Colour",
+    "table": 15,
+    "row": 6,
+    "column": 0,
+    "location": "Table 16, row 7, column 1"
+  },
+  {
+    "name": "t16_r08_c01",
+    "kind": "table_cell",
+    "default": "Pilling (ISO 12945-1 ICI pilling box)",
+    "table": 15,
+    "row": 7,
+    "column": 0,
+    "location": "Table 16, row 8, column 1"
+  },
+  {
+    "name": "t16_r08_c04",
+    "kind": "table_cell",
+    "default": "3 after 10,800 revolutions",
+    "table": 15,
+    "row": 7,
+    "column": 3,
+    "location": "Table 16, row 8, column 4"
+  },
+  {
+    "name": "t16_r11_c01",
+    "kind": "table_cell",
+    "default": "Rub fastness",
+    "table": 15,
+    "row": 10,
+    "column": 0,
+    "location": "Table 16, row 11, column 1"
+  },
+  {
+    "name": "t16_r12_c01",
+    "kind": "table_cell",
+    "default": "(EN ISO 015-X12)",
+    "table": 15,
+    "row": 11,
+    "column": 0,
+    "location": "Table 16, row 12, column 1"
+  },
+  {
+    "name": "t16_r13_c01",
+    "kind": "table_cell",
+    "default": "Sweat resistance (alkaline and acidic) (EN ISO 105-E04)",
+    "table": 15,
+    "row": 12,
+    "column": 0,
+    "location": "Table 16, row 13, column 1"
+  },
+  {
+    "name": "t16_r14_c01",
+    "kind": "table_cell",
+    "default": "Dimensional stability when washed\nafter 1 wash",
+    "table": 15,
+    "row": 13,
+    "column": 0,
+    "location": "Table 16, row 14, column 1"
+  },
+  {
+    "name": "t16_r15_c01",
+    "kind": "table_cell",
+    "default": "(EN ISO 6330)",
+    "table": 15,
+    "row": 14,
+    "column": 0,
+    "location": "Table 16, row 15, column 1"
+  },
+  {
+    "name": "t16_r15_c03",
+    "kind": "table_cell",
+    "default": "From 0% to -5%",
+    "table": 15,
+    "row": 14,
+    "column": 2,
+    "location": "Table 16, row 15, column 3"
+  },
+  {
+    "name": "t16_r15_c04",
+    "kind": "table_cell",
+    "default": "From 3% to -5%",
+    "table": 15,
+    "row": 14,
+    "column": 3,
+    "location": "Table 16, row 15, column 4"
+  },
+  {
+    "name": "t16_r16_c01",
+    "kind": "table_cell",
+    "default": "width",
+    "table": 15,
+    "row": 15,
+    "column": 0,
+    "location": "Table 16, row 16, column 1"
+  },
+  {
+    "name": "t17_r01_c03",
+    "kind": "table_cell",
+    "default": "XXS",
+    "table": 16,
+    "row": 0,
+    "column": 2,
+    "location": "Table 17, row 1, column 3"
+  },
+  {
+    "name": "t17_r01_c04",
+    "kind": "table_cell",
+    "default": "XS",
+    "table": 16,
+    "row": 0,
+    "column": 3,
+    "location": "Table 17, row 1, column 4"
+  },
+  {
+    "name": "t17_r01_c05",
+    "kind": "table_cell",
+    "default": "S",
+    "table": 16,
+    "row": 0,
+    "column": 4,
+    "location": "Table 17, row 1, column 5"
+  },
+  {
+    "name": "t17_r01_c06",
+    "kind": "table_cell",
+    "default": "M",
+    "table": 16,
+    "row": 0,
+    "column": 5,
+    "location": "Table 17, row 1, column 6"
+  },
+  {
+    "name": "t17_r01_c07",
+    "kind": "table_cell",
+    "default": "L",
+    "table": 16,
+    "row": 0,
+    "column": 6,
+    "location": "Table 17, row 1, column 7"
+  },
+  {
+    "name": "t17_r01_c08",
+    "kind": "table_cell",
+    "default": "XL",
+    "table": 16,
+    "row": 0,
+    "column": 7,
+    "location": "Table 17, row 1, column 8"
+  },
+  {
+    "name": "t17_r01_c09",
+    "kind": "table_cell",
+    "default": "2XL",
+    "table": 16,
+    "row": 0,
+    "column": 8,
+    "location": "Table 17, row 1, column 9"
+  },
+  {
+    "name": "t17_r01_c10",
+    "kind": "table_cell",
+    "default": "3XL",
+    "table": 16,
+    "row": 0,
+    "column": 9,
+    "location": "Table 17, row 1, column 10"
+  },
+  {
+    "name": "t17_r01_c11",
+    "kind": "table_cell",
+    "default": "4XL",
+    "table": 16,
+    "row": 0,
+    "column": 10,
+    "location": "Table 17, row 1, column 11"
+  },
+  {
+    "name": "t17_r01_c12",
+    "kind": "table_cell",
+    "default": "5XL",
+    "table": 16,
+    "row": 0,
+    "column": 11,
+    "location": "Table 17, row 1, column 12"
+  },
+  {
+    "name": "t17_r01_c13",
+    "kind": "table_cell",
+    "default": "6XL",
+    "table": 16,
+    "row": 0,
+    "column": 12,
+    "location": "Table 17, row 1, column 13"
+  },
+  {
+    "name": "t17_r01_c14",
+    "kind": "table_cell",
+    "default": "Tolerance",
+    "table": 16,
+    "row": 0,
+    "column": 13,
+    "location": "Table 17, row 1, column 14"
+  },
+  {
+    "name": "t17_r02_c01",
+    "kind": "table_cell",
+    "default": "A",
+    "table": 16,
+    "row": 1,
+    "column": 0,
+    "location": "Table 17, row 2, column 1"
+  },
+  {
+    "name": "t17_r02_c15",
+    "kind": "table_cell",
+    "default": "+ 1",
+    "table": 16,
+    "row": 1,
+    "column": 14,
+    "location": "Table 17, row 2, column 15"
+  },
+  {
+    "name": "t17_r03_c01",
+    "kind": "table_cell",
+    "default": "B",
+    "table": 16,
+    "row": 2,
+    "column": 0,
+    "location": "Table 17, row 3, column 1"
+  },
+  {
+    "name": "t17_r04_c01",
+    "kind": "table_cell",
+    "default": "C",
+    "table": 16,
+    "row": 3,
+    "column": 0,
+    "location": "Table 17, row 4, column 1"
+  },
+  {
+    "name": "t17_r05_c01",
+    "kind": "table_cell",
+    "default": "G",
+    "table": 16,
+    "row": 4,
+    "column": 0,
+    "location": "Table 17, row 5, column 1"
+  },
+  {
+    "name": "t17_r06_c01",
+    "kind": "table_cell",
+    "default": "I",
+    "table": 16,
+    "row": 5,
+    "column": 0,
+    "location": "Table 17, row 6, column 1"
+  },
+  {
+    "name": "t17_r07_c01",
+    "kind": "table_cell",
+    "default": "F",
+    "table": 16,
+    "row": 6,
+    "column": 0,
+    "location": "Table 17, row 7, column 1"
+  },
+  {
+    "name": "t17_r08_c01",
+    "kind": "table_cell",
+    "default": "L",
+    "table": 16,
+    "row": 7,
+    "column": 0,
+    "location": "Table 17, row 8, column 1"
+  }
+]
